@@ -9,7 +9,8 @@
   },
   "scripts": {
     "start": "node src/index.js",
-    "dry": "node src/index.js --dry-run"
+    "dry": "node src/index.js --dry-run",
+    "test": "node --test"
   },
   "dependencies": {
     "fast-xml-parser": "^4.4.1"
