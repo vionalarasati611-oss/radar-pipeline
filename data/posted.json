@@ -1,4 +1,32 @@
 {
-  "hashes": {},
-  "postsByDate": {}
+  "hashes": {
+    "fec49a11119163b3": {
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "date": "2026-12-16"
+    },
+    "c876e3b0ceac1fe4": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2",
+      "date": "2026-12-16"
+    },
+    "6dee9d87e9d020e0": {
+      "url": "https://go.dev/blog/llm-era",
+      "title": "Go Contributions in the LLM Era",
+      "date": "2026-12-16"
+    },
+    "7c5ebfb95ca27fab": {
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "title": "erkamyaman/sleepytoken",
+      "date": "2026-12-16"
+    },
+    "8c8ffeb602a3455d": {
+      "url": "https://github.com/DominikScholz/walzer",
+      "title": "DominikScholz/walzer",
+      "date": "2026-12-16"
+    }
+  },
+  "postsByDate": {
+    "2026-12-16": 1
+  }
 }

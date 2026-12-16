@@ -49,7 +49,7 @@ export async function fetchReddit(subreddits = []) {
           description: stripHtml(entryContent(entry)),
           score: 12,
           publishedAt: entry?.updated || entry?.published || '',
-          extra: { subreddit: sub },
+          extra: { subreddit: sub, image: 'https://www.google.com/s2/favicons?domain=reddit.com&sz=64' },
         });
       }
     } catch {

@@ -13,6 +13,6 @@ export async function fetchDevTo(limit = 8) {
     description: a.description || '',
     score: 8 + Number(a.public_reactions_count || 0) * 0.1,
     publishedAt: a.published_at,
-    extra: { author: a.user?.name, reactions: a.public_reactions_count },
+    extra: { author: a.user?.name, reactions: a.public_reactions_count, image: a.cover_image || a.social_image || '' },
   }));
 }

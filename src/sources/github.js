@@ -23,6 +23,6 @@ export async function fetchGitHubTrending({ token = '', days = 14, limit = 8 } =
     description: r.description || '',
     score: Math.log10((r.stargazers_count || 0) + 10) * 10,
     publishedAt: r.created_at,
-    extra: { stars: r.stargazers_count, forks: r.forks_count, language: r.language },
+    extra: { stars: r.stargazers_count, forks: r.forks_count, language: r.language, image: `https://opengraph.githubassets.com/1/${r.full_name}` },
   }));
 }

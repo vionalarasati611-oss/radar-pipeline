@@ -19,6 +19,6 @@ export async function fetchYouTube({ apiKey, query = 'AI prompt engineering', ma
       description: i.snippet?.description || '',
       score: 10,
       publishedAt: i.snippet?.publishedAt,
-      extra: { channel: i.snippet?.channelTitle },
+      extra: { channel: i.snippet?.channelTitle, image: `https://i.ytimg.com/vi/${i.id.videoId}/hqdefault.jpg` },
     }));
 }

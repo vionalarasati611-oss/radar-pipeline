@@ -13,6 +13,7 @@ import { fetchGoogleTrends } from './sources/trends.js';
 import { isSpam, matchesNiche, rank } from './score.js';
 import { dedupe, pruneHashes } from './dedup.js';
 import { summarize } from './summarize.js';
+import { fetchOgImage } from './lib/og.js';
 import { buildDigest, buildLatest } from './digest.js';
 import { publishToBlogger } from './publish.js';
 
@@ -95,6 +96,14 @@ async function main() {
   if (!picked.length) {
     log.info('Tidak ada kandidat baru. Tidak ada post.');
     return;
+  }
+
+  // Lengkapi gambar preview untuk item yang masuk digest.
+  for (const item of picked) {
+    if (!item.extra?.image || item.extra.image.includes('favicons')) {
+      const image = await fetchOgImage(item.url);
+      if (image) item.extra = { ...(item.extra || {}), image };
+    }
   }
 
   const summaries = [];

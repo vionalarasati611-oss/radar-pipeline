@@ -61,6 +61,7 @@ export function buildDigest(items, summaries, dateKey) {
 
   const itemsHtml = pairs.map(({ item, summary }, i) => `
     <h2>${i + 1}. <a href="${escapeHtml(item.url)}" rel="noopener nofollow" target="_blank">${escapeHtml(item.title)}</a></h2>
+    ${item.extra?.image ? `<p><img alt="" loading="lazy" src="${escapeHtml(item.extra.image)}" style="max-width:480px;border-radius:10px"/></p>` : ''}
     <p><strong>Ringkasan:</strong> ${escapeHtml(summary.ringkasan)}</p>
     <p><strong>Kenapa menarik:</strong> ${escapeHtml(reason(item))}</p>
     <p><a href="${escapeHtml(item.url)}" rel="noopener nofollow" target="_blank">Sumber asli</a> · <span>${escapeHtml(item.source)}</span></p>
@@ -91,6 +92,7 @@ function slim(item) {
     url: item.url,
     source: item.source,
     summary: truncate(item.description || '', 140),
+    image: item.extra?.image || '',
     ...(item.extra?.subreddit ? { sub: item.extra.subreddit } : {}),
     ...(item.extra?.channel ? { channel: item.extra.channel } : {}),
   };
