@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-16T13:34:10.021Z",
+  "generatedAt": "2026-12-16T15:39:48.517Z",
   "trending": [
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News"
-    },
-    {
-      "title": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "DominikScholz/walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "source": "GitHub Trending"
-    },
     {
       "title": "MANMAY01-bug/local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
@@ -40,46 +15,35 @@
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
       "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "source": "Dev.to"
-    }
-  ],
-  "hn": [
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News",
-      "summary": "https: web.archive.org web 20261216004833 https: openintel...",
-      "image": "https://www.google.com/s2/favicons?domain=openintelligence.foundation&sz=64"
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Hacker News",
-      "summary": "https: artificialanalysis.ai evaluations artificial-analysi...",
-      "image": "https://www.google.com/s2/favicons?domain=blog.google&sz=64"
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "source": "Dev.to"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=go.dev&sz=64"
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "source": "Dev.to"
+    },
+    {
+      "title": "MassLab-SII/WorldAAKit",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "source": "Dev.to"
+    },
+    {
+      "title": "The Keynote Had Me at Hello",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "source": "Dev.to"
     }
   ],
+  "hn": [],
   "github": [
-    {
-      "title": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "source": "GitHub Trending",
-      "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "image": "https://opengraph.githubassets.com/1/erkamyaman/sleepytoken"
-    },
-    {
-      "title": "DominikScholz/walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "source": "GitHub Trending",
-      "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine.…",
-      "image": "https://opengraph.githubassets.com/1/DominikScholz/walzer"
-    },
     {
       "title": "MANMAY01-bug/local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
