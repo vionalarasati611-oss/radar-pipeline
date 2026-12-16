@@ -1,0 +1,1207 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' lang='id' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
+  <meta content='#0b0f17' name='theme-color'/>
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/></title>
+
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' name='description'/>
+  <b:else/>
+    <meta content='Tren AI, Prompt Engineering &amp; Developer Tools diringkas dalam Bahasa Indonesia. Sumber: Hacker News, GitHub, Reddit, YouTube, Dev.to.' name='description'/>
+  </b:if>
+
+  <link expr:href='data:blog.url' rel='canonical'/>
+
+  <meta expr:content='data:blog.pageTitle' property='og:title'/>
+  <meta expr:content='data:blog.url' property='og:url'/>
+  <meta content='Prompt Studio Radar' property='og:site_name'/>
+  <meta content='id_ID' property='og:locale'/>
+  <b:if cond='data:blog.pageType == "item"'>
+    <meta content='article' property='og:type'/>
+  <b:else/>
+    <meta content='website' property='og:type'/>
+  </b:if>
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' property='og:description'/>
+  <b:else/>
+    <meta content='Tren AI, Prompt Engineering &amp; Developer Tools diringkas dalam Bahasa Indonesia.' property='og:description'/>
+  </b:if>
+
+  <meta content='summary_large_image' name='twitter:card'/>
+  <meta expr:content='data:blog.pageTitle' name='twitter:title'/>
+
+  <link href='https://hn.algolia.com' rel='preconnect'/>
+  <link href='https://api.github.com' rel='preconnect'/>
+  <link href='https://dev.to' rel='preconnect'/>
+
+  <script type='application/ld+json'>
+  {"@context":"https://schema.org","@type":"WebSite","name":"Prompt Studio Radar","url":"<data:blog.homepageUrl/>","inLanguage":"id-ID","description":"Agregator tren AI, Prompt Engineering dan Developer Tools berbahasa Indonesia.","potentialAction":{"@type":"SearchAction","target":"<data:blog.homepageUrl/>search?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+
+  <b:skin><![CDATA[
+/*!
+ * Theme: Prompt Studio Radar
+ * Deskripsi: Tema ringan untuk agregator tren AI, prompt & developer tools.
+ * Versi: 1.0
+ */
+:root{
+  --bg:#f6f7fb;
+  --surface:#ffffff;
+  --surface-2:#eef1f7;
+  --text:#12161f;
+  --muted:#5b6474;
+  --border:#e3e7ef;
+  --accent:#4f46e5;
+  --accent-2:#0891b2;
+  --accent-ink:#ffffff;
+  --chip-bg:#eef0ff;
+  --chip-ink:#3f3acb;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 10px 28px rgba(16,24,40,.07);
+  --radius:16px;
+  --radius-sm:10px;
+  --wrap:1160px;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  color-scheme:light;
+}
+html[data-theme="dark"]{
+  --bg:#0b0f17;
+  --surface:#121826;
+  --surface-2:#182033;
+  --text:#e7ebf3;
+  --muted:#9aa4b6;
+  --border:#232c40;
+  --accent:#818cf8;
+  --accent-2:#38bdf8;
+  --accent-ink:#0b0f17;
+  --chip-bg:#1c2540;
+  --chip-ink:#a5b4fc;
+  --shadow:0 1px 2px rgba(0,0,0,.5),0 12px 32px rgba(0,0,0,.4);
+  color-scheme:dark;
+}
+html[data-theme="dark"] body{background:radial-gradient(900px 440px at 12% -10%,rgba(129,140,248,.16),transparent 70%),radial-gradient(720px 400px at 92% -5%,rgba(56,189,248,.12),transparent 70%),var(--bg);background-attachment:fixed}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 420px at 12% -10%,rgba(79,70,229,.09),transparent 70%),radial-gradient(720px 380px at 92% -5%,rgba(8,145,178,.08),transparent 70%),var(--bg);background-attachment:fixed;color:var(--text);font:400 16px/1.65 var(--font);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+[hidden]{display:none !important}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:8px}
+.skip-link:focus{left:16px}
+
+/* ===== Header ===== */
+.site-header{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--border)}
+@supports (background: color-mix(in srgb, red 50%, blue)){
+  .site-header{background:color-mix(in srgb, var(--surface) 88%, transparent);backdrop-filter:saturate(140%) blur(12px)}
+}
+.header-inner{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap}
+.header-brand{flex:0 0 auto}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;font-weight:800;font-size:18px;flex:0 0 auto}
+.brand-name{display:block;font-weight:800;letter-spacing:-.02em;line-height:1.15;font-size:17px}
+.brand-tag{display:block;font-size:11px;color:var(--muted);line-height:1.3}
+.site-nav{margin-left:auto;display:flex;align-items:center;gap:10px}
+.menu{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{position:relative;display:block;padding:8px 10px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}
+.menu a::after{content:"";position:absolute;left:10px;right:10px;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+.menu a:hover::after{transform:scaleX(1)}
+.menu a:hover{background:var(--surface-2);color:var(--text);text-decoration:none}
+.search{display:flex;align-items:center;gap:6px;background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:3px 3px 3px 12px}
+.search input{border:0;background:transparent;color:var(--text);font:inherit;font-size:14px;width:140px;outline:none;padding:6px 0}
+.search button{border:0;background:var(--accent);color:var(--accent-ink);border-radius:999px;width:30px;height:30px;display:grid;place-items:center;cursor:pointer;font-size:14px}
+.theme-toggle,.menu-toggle{border:1px solid var(--border);background:var(--surface);color:var(--text);width:38px;height:38px;border-radius:10px;display:grid;place-items:center;cursor:pointer;flex:0 0 auto;line-height:1}
+.theme-toggle:hover,.menu-toggle:hover{background:var(--surface-2)}
+.menu-toggle{display:none;font-size:18px}
+
+/* ===== Ticker ===== */
+.ticker{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--border);background:var(--surface);overflow:hidden;padding:8px 20px;max-width:var(--wrap);margin:0 auto}
+.ticker-label{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent-2));padding:5px 10px;border-radius:999px}
+.ticker-label::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.ticker-viewport{overflow:hidden;flex:1 1 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker-track{display:inline-flex;white-space:nowrap;animation:ticker 70s linear infinite;will-change:transform}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-item{color:var(--muted);font-size:13px;padding:0 14px;border-right:1px solid var(--border);line-height:1.4}
+.ticker-item:hover{color:var(--text);text-decoration:none}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* ===== Layout ===== */
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;padding-top:28px;padding-bottom:40px}
+.content{min-width:0}
+.sidebar{min-width:0;display:flex;flex-direction:column;gap:18px}
+@media (min-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 320px;align-items:start}
+  .sidebar{position:sticky;top:88px}
+}
+.page-title{font-size:clamp(20px,4vw,26px);margin:0 0 18px;letter-spacing:-.02em}
+
+/* ===== Hero homepage ===== */
+.hero{position:relative;overflow:hidden;border-radius:22px;padding:clamp(22px,4vw,40px);margin:0 0 24px;background:linear-gradient(120deg,#111a2e 0%,#1b2a52 55%,#0e3b4a 100%);color:#fff;box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(129,140,248,.55),transparent 60%),radial-gradient(circle at 70% 70%,rgba(56,189,248,.35),transparent 55%);pointer-events:none}
+.hero-kicker{margin:0;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#a5b4fc}
+.hero-title{margin:.35em 0 .4em;font-size:clamp(24px,4.5vw,40px);line-height:1.12;letter-spacing:-.03em;max-width:22ch;font-weight:800}
+.hero-sub{margin:0 0 20px;max-width:54ch;color:rgba(231,235,243,.78);font-size:15px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:#12161f}
+.hero .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero .btn:hover{filter:none;transform:translateY(-1px)}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.section-head h2{display:flex;align-items:center;gap:9px;font-size:18px;margin:0;letter-spacing:-.01em}
+.section-head h2::before{content:"";width:18px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2));flex:0 0 auto}
+.section-head .more{font-size:13px;font-weight:600;color:var(--muted)}
+.section-head .more:hover{color:var(--text);text-decoration:none}
+
+/* ===== Post cards ===== */
+.post-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.post-card{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px;box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;position:relative;overflow:hidden}
+.post-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2));transform:scaleY(.3);transform-origin:top;transition:transform .2s ease;z-index:1}
+.post-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 34px rgba(16,24,40,.14)}
+.post-card:hover::before{transform:scaleY(1)}
+.card-media{margin:-18px -18px 4px;aspect-ratio:16/8;overflow:hidden;background:var(--surface-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.post-card:hover .card-media img{transform:scale(1.04)}
+@media (min-width:1024px){
+  .post-list .post-card:first-child{grid-column:span 2}
+  .post-list .post-card:first-child .card-title{font-size:22px;line-height:1.28}
+  .post-list .post-card:first-child .card-snippet{-webkit-line-clamp:4}
+  .post-list .post-card:first-child .card-media{aspect-ratio:21/7}
+}
+.card-labels{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--chip-bg);color:var(--chip-ink);border-radius:999px;padding:3px 10px;font-size:11px;font-weight:700;letter-spacing:.01em;line-height:1.6}
+.chip:hover{text-decoration:none;filter:brightness(.96)}
+.chip-count{background:var(--surface);border-radius:999px;padding:0 6px;font-size:10px}
+.card-title{font-size:17px;line-height:1.35;margin:0;letter-spacing:-.01em}
+.card-title a{color:var(--text)}
+.card-title a:hover{color:var(--accent);text-decoration:none}
+.card-snippet{color:var(--muted);font-size:14px;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-snippet p{margin:0 0 6px}
+.card-snippet img{max-height:150px;width:100%;object-fit:cover;border-radius:8px;margin:2px 0}
+.card-snippet br{display:none}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;font-size:12px;color:var(--muted)}
+.card-more{font-weight:700;color:var(--accent);white-space:nowrap}
+.card-more:hover{text-decoration:none}
+.card-date{display:inline-flex;align-items:center;gap:5px}
+
+/* ===== Radar grid (sumber eksternal) ===== */
+.radar-grid{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 28px}
+@media (min-width:720px){.radar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.radar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.source-col{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);min-width:0}
+.source-title{display:flex;align-items:center;gap:8px;font-size:14px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.source-title::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent-2);flex:0 0 auto}
+.source-col:nth-child(5n+1) .source-title::before{background:#f97316}
+.source-col:nth-child(5n+2) .source-title::before{background:#8b5cf6}
+.source-col:nth-child(5n+3) .source-title::before{background:#ef4444}
+.source-col:nth-child(5n+4) .source-title::before{background:#e11d48}
+.source-col:nth-child(5n+5) .source-title::before{background:#0ea5e9}
+.source-list{display:flex;flex-direction:column;gap:8px}
+.src-item{display:flex;flex-direction:row;align-items:center;gap:10px;padding:8px 10px;border-radius:var(--radius-sm);background:var(--surface-2);border:1px solid transparent;color:var(--text)}
+.src-item:hover{border-color:var(--accent);text-decoration:none}
+.src-item-body{display:flex;flex-direction:column;gap:2px;min-width:0}
+.src-thumb{width:30px;height:30px;border-radius:8px;object-fit:cover;flex:0 0 auto;background:var(--surface)}
+.src-item-title{font-size:13.5px;font-weight:600;line-height:1.4}
+.src-item-meta{font-size:11.5px;color:var(--muted)}
+.skeleton{height:44px;border-radius:var(--radius-sm);background:linear-gradient(90deg,var(--surface-2) 25%,var(--border) 50%,var(--surface-2) 75%);background-size:200% 100%;animation:shimmer 1.4s infinite linear}
+@keyframes shimmer{to{background-position:-200% 0}}
+.radar-error{font-size:13px;color:var(--muted);margin:0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.retry{border:1px solid var(--border);background:var(--surface);color:var(--accent);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.retry:hover{background:var(--chip-bg)}
+.empty{font-size:13px;color:var(--muted);margin:0}
+
+/* ===== Sidebar widgets ===== */
+.widget-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.widget-title{font-size:13px;margin:0 0 12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.widget-card ul{list-style:none;margin:0;padding:0}
+.popular-list{display:flex;flex-direction:column;gap:10px}
+.popular-item{display:flex;gap:10px;align-items:flex-start;border-bottom:1px dashed var(--border);padding-bottom:10px}
+.popular-item:last-child{border-bottom:0;padding-bottom:0}
+.popular-thumb img{width:56px;height:56px;object-fit:cover;border-radius:8px}
+.popular-title{font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}
+.popular-title:hover{color:var(--accent);text-decoration:none}
+.label-cloud{display:flex;flex-wrap:wrap;gap:6px}
+.social-list{display:flex;flex-direction:column;gap:6px}
+.social-list a{font-size:14px;font-weight:600}
+.widget-card .blogarchive-select{width:100%;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--text)}
+.archive-list{display:flex;flex-direction:column;gap:6px}
+.archive-link{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:600;color:var(--text)}
+.archive-link:hover{color:var(--accent);text-decoration:none}
+.archive-link .chip-count{background:var(--surface-2)}
+
+/* ===== Halaman post ===== */
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);margin:0 0 14px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--accent)}
+.breadcrumb .sep{opacity:.5}
+.breadcrumb .current{color:var(--text);max-width:46ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:clamp(18px,4vw,36px);box-shadow:var(--shadow)}
+.post-title{font-size:clamp(24px,5vw,36px);line-height:1.2;letter-spacing:-.025em;margin:0 0 10px}
+.post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--muted);font-size:13px;margin:0 0 22px;padding-bottom:18px;border-bottom:1px solid var(--border)}
+.post-meta .sep{opacity:.5}
+.post-body{font-size:16.5px;line-height:1.75;overflow-wrap:break-word}
+.post-body h2,.post-body h3,.post-body h4{line-height:1.3;letter-spacing:-.015em;margin:1.6em 0 .6em}
+.post-body h2{font-size:24px}
+.post-body h3{font-size:20px}
+.post-body p{margin:0 0 1em}
+.post-body a{text-decoration:underline;text-underline-offset:3px}
+.post-body ul,.post-body ol{padding-left:1.4em;margin:0 0 1em}
+.post-body li{margin:.25em 0}
+.post-body img{border-radius:12px;margin:1em auto}
+.post-body blockquote{margin:1.2em 0;padding:10px 16px;border-left:3px solid var(--accent);background:var(--surface-2);border-radius:0 10px 10px 0;color:var(--muted)}
+.post-body code{font-family:var(--mono);font-size:.9em;background:var(--surface-2);padding:2px 6px;border-radius:6px}
+.post-body pre{background:var(--surface-2);padding:14px;border-radius:12px;overflow:auto;font-family:var(--mono);font-size:13.5px;line-height:1.6}
+.post-body pre code{background:none;padding:0}
+.post-body table{width:100%;border-collapse:collapse;font-size:14px;margin:1em 0;display:block;overflow-x:auto}
+.post-body th,.post-body td{border:1px solid var(--border);padding:8px 10px;text-align:left}
+.post-body th{background:var(--surface-2)}
+.post-labels{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 0}
+.source-box{display:flex;flex-direction:column;gap:8px;margin:22px 0 0;padding:14px 16px;border:1px dashed var(--accent);border-radius:12px;background:var(--chip-bg)}
+.source-box strong{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--chip-ink)}
+.source-box p{margin:0;font-size:13.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;align-self:flex-start;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:20px 0 0;font-size:13px;color:var(--muted)}
+.share-btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600;cursor:pointer}
+.share-btn:hover{background:var(--surface-2);text-decoration:none}
+.related{margin:24px 0 0}
+.related-title{font-size:15px;margin:0 0 10px}
+.related-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.related-link{display:block;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font-size:14px;font-weight:600}
+.related-link:hover{border-color:var(--accent);text-decoration:none}
+.pagination{display:flex;justify-content:space-between;gap:10px;margin:24px 0 0}
+.page-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700}
+.page-btn:hover{border-color:var(--accent);text-decoration:none}
+
+/* ===== Komentar ===== */
+.comments-wrap{margin:24px 0 0}
+.comments{margin:0}
+.comments h4{font-size:15px;margin:0 0 12px}
+.comments dl{margin:0}
+.comments dt{font-weight:700;font-size:13.5px;margin-top:14px}
+.comments dd{margin:4px 0 0 0;font-size:14px;color:var(--muted)}
+.comments .comment-body p{margin:0}
+.comments .comment-timestamp a{font-size:12px;color:var(--muted)}
+.comment-form{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.comment-form input,.comment-form textarea{width:100%;border:1px solid var(--border);background:var(--surface-2);color:var(--text);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.comment-form .comment-button,.comments .comment-actions a{background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+
+/* ===== Footer ===== */
+.site-footer{margin-top:40px;border-top:1px solid var(--border);background:var(--surface);position:relative}
+.site-footer::before{content:"";position:absolute;top:-1px;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),var(--accent-2),transparent)}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:24px;padding-top:36px;padding-bottom:24px}
+@media (min-width:720px){.footer-grid{grid-template-columns:2fr 1fr 1fr}}
+.footer-col h4{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 10px}
+.footer-col p{font-size:14px;color:var(--muted);margin:0;max-width:44ch}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.footer-col a{color:var(--text);font-size:14px}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--border);padding-top:16px;padding-bottom:24px;font-size:12.5px;color:var(--muted)}
+.footer-credit{max-width:52ch}
+.footer-bottom a{color:var(--muted)}
+
+/* ===== Responsif ===== */
+@media (max-width:960px){
+  .menu-toggle{display:grid}
+  .site-nav{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  .menu{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:6px;margin-top:6px;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:10px 12px}
+  .search{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 14px}
+  .brand-tag{display:none}
+  .ticker{padding-left:14px;padding-right:14px;gap:8px}
+  .ticker-label{display:none}
+  .post-list{grid-template-columns:1fr}
+  .post-card{padding:16px}
+  .post-meta{gap:6px}
+  .footer-credit{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .ticker-track{animation:none;flex-wrap:wrap;white-space:normal}
+  .ticker-item[aria-hidden="true"]{display:none}
+}
+]]></b:skin>
+</head>
+<body class='radar-body'>
+<a class='skip-link' href='#main-content'>Lewati ke konten utama</a>
+
+<header class='site-header'>
+  <div class='wrap header-inner'>
+    <div class='header-brand'>
+      <b:section id='header' maxwidgets='1' showaddelement='no'>
+        <b:widget id='Header1' locked='true' title='Prompt Studio Radar (Header)' type='Header' version='2' visible='true'>
+          <b:includable id='main'>
+            <a class='brand' expr:href='data:blog.homepageUrl' expr:title='data:title'>
+              <span aria-hidden='true' class='brand-mark'>R</span>
+              <span class='brand-text'>
+                <span class='brand-name'><data:title/></span>
+                <span class='brand-tag'>Tren AI, Prompt &amp; Developer Tools</span>
+              </span>
+            </a>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </div>
+
+    <nav aria-label='Menu utama' class='site-nav' id='site-nav'>
+      <ul class='menu' id='site-menu'>
+        <li><a expr:href='data:blog.homepageUrl'>Beranda</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/GitHub%20Trending"'>GitHub</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Hacker%20News"'>Hacker News</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Reddit"'>Reddit</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/YouTube"'>YouTube</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Prompt%20Library"'>Prompt Library</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Tools"'>Tools</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/tentang-kami.html"'>Tentang</a></li>
+      </ul>
+      <form action='/search' class='search' method='get' role='search'>
+        <label class='sr-only' for='search-input'>Cari artikel</label>
+        <input id='search-input' name='q' placeholder='Cari…' type='search'/>
+        <button aria-label='Cari' type='submit'>⌕</button>
+      </form>
+      <button aria-label='Ganti tema terang/gelap' aria-pressed='false' class='theme-toggle' id='theme-toggle' type='button'>◐</button>
+      <button aria-controls='site-menu' aria-expanded='false' aria-label='Buka menu' class='menu-toggle' id='menu-toggle' type='button'>☰</button>
+    </nav>
+  </div>
+</header>
+
+<div aria-label='Tren terbaru' class='ticker' id='radar-ticker' role='region'>
+  <span class='ticker-label'>Trending</span>
+  <div class='ticker-viewport'>
+    <div class='ticker-track' id='ticker-track'>
+      <span class='ticker-item'>Prompt Studio Radar · Tren AI, prompt engineering &amp; developer tools</span>
+      <span class='ticker-item'>Ringkasan singkat, sumber asli selalu disertakan</span>
+      <span class='ticker-item'>Prompt Studio Radar · Tren AI, prompt engineering &amp; developer tools</span>
+      <span class='ticker-item'>Ringkasan singkat, sumber asli selalu disertakan</span>
+    </div>
+  </div>
+</div>
+
+<div class='wrap layout'>
+  <main class='content' id='main-content'>
+    <b:section class='main' id='main' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+        <b:includable id='main' var='top'>
+          <b:if cond='data:blog.pageType == "item" or data:blog.pageType == "static_page"'>
+            <b:loop values='data:posts' var='post'>
+              <b:include data='post' name='postFull'/>
+            </b:loop>
+          <b:else/>
+            <b:if cond='data:blog.searchLabel'>
+              <h1 class='page-title'>Label: <data:blog.searchLabel/></h1>
+            <b:else/>
+              <b:if cond='data:blog.pageType == "index"'>
+                <section class='hero'>
+                  <p class='hero-kicker'>Prompt Studio Radar</p>
+                  <h1 class='hero-title'>Tren AI, prompt &amp; developer tools, diringkas tiap hari.</h1>
+                  <p class='hero-sub'>Dari Hacker News, GitHub, Reddit, YouTube, dan Dev.to. Ringkas, netral, dan sumber asli selalu ditautkan.</p>
+                  <div class='hero-actions'>
+                    <a class='btn' expr:href='data:blog.homepageUrl + "search/label/Prompt%20Library"'>Prompt Library</a>
+                    <a class='btn btn-ghost' expr:href='data:blog.homepageUrl + "search/label/Tools"'>Tools</a>
+                  </div>
+                </section>
+                <section aria-labelledby='radar-grid-title' class='radar-section'>
+                  <div class='section-head'>
+                    <h2 id='radar-grid-title'>Radar Sumber</h2>
+                    <span class='more'>live · HN · GitHub · Reddit · YouTube · Dev.to</span>
+                  </div>
+                  <div class='radar-grid' id='radar-grid'></div>
+                </section>
+              </b:if>
+            </b:if>
+
+            <div class='post-list' id='post-list'>
+              <b:loop values='data:posts' var='post'>
+                <b:include data='post' name='postCard'/>
+              </b:loop>
+            </div>
+
+            <b:include name='pagination'/>
+          </b:if>
+        </b:includable>
+
+        <b:includable id='postCard' var='post'>
+          <article class='post-card hentry'>
+            <b:if cond='data:post.labels'>
+              <div class='card-labels'>
+                <b:loop values='data:post.labels' var='label'>
+                  <a class='chip' expr:href='data:label.url' rel='tag'><data:label.name/></a>
+                </b:loop>
+              </div>
+            </b:if>
+            <h2 class='card-title entry-title'>
+              <a expr:href='data:post.url'><data:post.title/></a>
+            </h2>
+            <div class='card-snippet entry-summary'>
+              <data:post.body/>
+            </div>
+            <div class='card-meta'>
+              <time class='card-date published' expr:datetime='data:post.timestampISO8601'><data:post.timestamp/></time>
+              <a class='card-more' expr:href='data:post.url'>Baca →</a>
+            </div>
+          </article>
+        </b:includable>
+        <b:includable id='postFull' var='post'>
+          <article class='post hentry' itemscope='itemscope' itemtype='https://schema.org/BlogPosting'>
+            <nav aria-label='Breadcrumb' class='breadcrumb'>
+              <a expr:href='data:blog.homepageUrl'>Beranda</a>
+              <b:if cond='data:post.labels'>
+                <b:loop values='data:post.labels' var='label'>
+                  <span class='sep'>/</span>
+                  <a expr:href='data:label.url'><data:label.name/></a>
+                </b:loop>
+              <b:else/>
+                <span class='sep'>/</span>
+                <span>AI &amp; Tech</span>
+              </b:if>
+              <span class='sep'>/</span>
+              <span class='current'><data:post.title/></span>
+            </nav>
+
+            <h1 class='post-title entry-title' itemprop='headline'><data:post.title/></h1>
+
+            <div class='post-meta'>
+              <time expr:datetime='data:post.timestampISO8601' itemprop='datePublished'><data:post.timestamp/></time>
+              <b:if cond='data:post.author'>
+                <span class='sep'>·</span>
+                <span itemprop='author'><data:post.author/></span>
+              </b:if>
+              <b:if cond='data:post.numComments'>
+                <span class='sep'>·</span>
+                <a expr:href='data:post.url + "#comments"'><data:post.numComments/> komentar</a>
+              </b:if>
+            </div>
+
+            <div class='post-body entry-content' id='post-body' itemprop='articleBody'>
+              <data:post.body/>
+            </div>
+
+            <b:if cond='data:post.labels'>
+              <div class='post-labels'>
+                <b:loop values='data:post.labels' var='label'>
+                  <a class='chip' expr:href='data:label.url' rel='tag'><data:label.name/></a>
+                </b:loop>
+              </div>
+            </b:if>
+
+            <div class='source-box' hidden='hidden' id='source-box'>
+              <strong>Sumber Asli</strong>
+              <p>Ringkasan ini merujuk ke sumber asli. Baca detail lengkap dan hargai karya pembuatnya.</p>
+              <a class='btn' href='#' id='source-link' rel='noopener nofollow' target='_blank'>Buka sumber</a>
+            </div>
+
+            <div class='share' id='share'>
+              <span>Bagikan:</span>
+              <a class='share-btn' data-share='x' href='#' rel='noopener nofollow'>X</a>
+              <a class='share-btn' data-share='fb' href='#' rel='noopener nofollow'>Facebook</a>
+              <a class='share-btn' data-share='tg' href='#' rel='noopener nofollow'>Telegram</a>
+              <a class='share-btn' data-share='wa' href='#' rel='noopener nofollow'>WhatsApp</a>
+              <button class='share-btn' data-share='copy' type='button'>Salin tautan</button>
+            </div>
+
+            <div class='related' id='related-posts'>
+              <h3 class='related-title'>Baca juga</h3>
+              <ul class='related-list' id='related-list'></ul>
+            </div>
+
+            <div class='comments-wrap'>
+              <b:include data='post' name='comments'/>
+            </div>
+          </article>
+        </b:includable>
+
+        <b:includable id='pagination'>
+          <nav aria-label='Navigasi halaman' class='pagination'>
+            <b:if cond='data:newerPageUrl'>
+              <a class='page-btn' expr:href='data:newerPageUrl'>← Terbaru</a>
+            </b:if>
+            <b:if cond='data:olderPageUrl'>
+              <a class='page-btn' expr:href='data:olderPageUrl'>Lebih lama →</a>
+            </b:if>
+          </nav>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </main>
+
+  <aside aria-label='Sidebar' class='sidebar'>
+    <b:section class='sidebar-widgets' id='sidebar' showaddelement='yes'>
+      <b:widget id='PopularPosts1' locked='false' title='Populer' type='PopularPosts' version='2' visible='true'>
+        <b:includable id='main'>
+          <div class='widget-card'>
+            <h3 class='widget-title'><data:title/></h3>
+            <ul class='popular-list'>
+              <b:loop values='data:posts' var='post'>
+                <li class='popular-item'>
+                  <b:if cond='data:post.thumbnail'>
+                    <a class='popular-thumb' expr:href='data:post.href'>
+                      <img expr:alt='data:post.title' expr:src='data:post.thumbnail' loading='lazy'/>
+                    </a>
+                  </b:if>
+                  <a class='popular-title' expr:href='data:post.href'><data:post.title/></a>
+                </li>
+              </b:loop>
+            </ul>
+          </div>
+        </b:includable>
+      </b:widget>
+
+      <b:widget id='Label1' locked='false' title='Label' type='Label' version='2' visible='true'>
+        <b:includable id='main'>
+          <div class='widget-card'>
+            <h3 class='widget-title'><data:title/></h3>
+            <div class='label-cloud'>
+              <b:loop values='data:labels' var='label'>
+                <a class='chip' expr:href='data:label.url'>
+                  <data:label.name/>
+                  <b:if cond='data:showFreqNumbers'>
+                    <span class='chip-count'><data:label.count/></span>
+                  </b:if>
+                </a>
+              </b:loop>
+            </div>
+          </div>
+        </b:includable>
+      </b:widget>
+
+      <b:widget id='BlogArchive1' locked='false' title='Arsip' type='BlogArchive' version='2' visible='true'>
+        <b:includable id='main'>
+          <div class='widget-card'>
+            <h3 class='widget-title'><data:title/></h3>
+            <div class='widget-content'>
+              <b:include data='data' name='flat'/>
+            </div>
+          </div>
+        </b:includable>
+        <b:includable id='flat' var='data'>
+          <ul class='archive-list'>
+            <b:loop values='data:data' var='i'>
+              <li class='archive-item'>
+                <a class='archive-link' expr:href='data:i.url'>
+                  <data:i.name/>
+                  <span class='chip-count'><data:i.post-count/></span>
+                </a>
+              </li>
+            </b:loop>
+          </ul>
+        </b:includable>
+      </b:widget>
+
+      <b:widget id='LinkList1' locked='false' title='Ikuti' type='LinkList' version='2' visible='true'>
+        <b:includable id='main'>
+          <div class='widget-card'>
+            <h3 class='widget-title'><data:title/></h3>
+            <ul class='social-list'>
+              <b:loop values='data:links' var='link'>
+                <li><a expr:href='data:link.target' rel='noopener' target='_blank'><data:link.name/></a></li>
+              </b:loop>
+            </ul>
+          </div>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </aside>
+</div>
+<footer class='site-footer'>
+  <div class='wrap footer-grid'>
+    <div class='footer-col'>
+      <h4>Prompt Studio Radar</h4>
+      <p>Tren AI, prompt engineering, dan developer tools diringkas dalam Bahasa Indonesia. Setiap ringkasan menyertakan tautan ke sumber asli.</p>
+    </div>
+    <div class='footer-col'>
+      <h4>Halaman</h4>
+      <ul>
+        <li><a expr:href='data:blog.homepageUrl + "p/tentang-kami.html"'>Tentang Kami</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/kontak.html"'>Kontak</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/kebijakan-privasi.html"'>Kebijakan Privasi</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/disclaimer.html"'>Disclaimer</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/dmca.html"'>DMCA</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "p/kebijakan-editorial.html"'>Kebijakan Editorial</a></li>
+      </ul>
+    </div>
+    <div class='footer-col'>
+      <h4>Label</h4>
+      <ul>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/GitHub%20Trending"'>GitHub Trending</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Hacker%20News"'>Hacker News</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Prompt%20Library"'>Prompt Library</a></li>
+        <li><a expr:href='data:blog.homepageUrl + "search/label/Tools"'>Tools</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class='wrap footer-bottom'>
+    <span>© <span id='year'>2026</span> Prompt Studio Radar</span>
+    <span class='footer-credit'>Dibuat manual, diringkas dengan bantuan AI, ditinjau manusia.</span>
+    <b:section id='attribution' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Attribution1' locked='true' title='' type='Attribution' version='2' visible='true'>
+        <b:includable id='main'>
+          <a href='https://www.blogger.com' rel='nofollow noopener' target='_blank'>Powered by Blogger</a>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </div>
+</footer>
+
+<script type='text/javascript'>
+//<![CDATA[
+(function () {
+  'use strict';
+
+  /* ============================================================
+   * Konfigurasi
+   * ============================================================ */
+  var CONFIG = {
+    // latest.json ditulis otomatis oleh radar-pipeline ke GitHub Pages.
+    DATA_URL: 'https://vionalarasati611-oss.github.io/radar-pipeline/latest.json',
+    TTL: {
+      ticker: 10 * 60 * 1000,
+      hn: 20 * 60 * 1000,
+      github: 30 * 60 * 1000,
+      devto: 30 * 60 * 1000,
+      pipeline: 15 * 60 * 1000
+    },
+    TIMEOUT: 8000
+  };
+
+  /* ============================================================
+   * util: cache() - localStorage dengan TTL
+   * ============================================================ */
+  var Cache = (function () {
+    var NS = 'radar:';
+    function get(key, ttl) {
+      try {
+        var raw = localStorage.getItem(NS + key);
+        if (!raw) return null;
+        var obj = JSON.parse(raw);
+        if (!obj || typeof obj.t !== 'number' || (Date.now() - obj.t) > ttl) {
+          localStorage.removeItem(NS + key);
+          return null;
+        }
+        return obj.v;
+      } catch (e) { return null; }
+    }
+    function set(key, value) {
+      try { localStorage.setItem(NS + key, JSON.stringify({ t: Date.now(), v: value })); } catch (e) {}
+    }
+    return { get: get, set: set };
+  })();
+
+  /* ============================================================
+   * util: sanitize() - membersihkan teks sebelum masuk DOM
+   * ============================================================ */
+  function sanitize(text) {
+    var d = document.createElement('div');
+    d.textContent = (text === null || text === undefined) ? '' : String(text);
+    return d.innerHTML;
+  }
+
+  function safeUrl(url) {
+    try {
+      var p = new URL(String(url), location.href);
+      return (p.protocol === 'https:' || p.protocol === 'http:') ? p.href : '';
+    } catch (e) { return ''; }
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== null && text !== undefined) n.textContent = String(text);
+    return n;
+  }
+
+  function fetchJSON(url, ms) {
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, ms || CONFIG.TIMEOUT);
+    return fetch(url, {
+      signal: ctrl ? ctrl.signal : undefined,
+      headers: { 'Accept': 'application/json' }
+    }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      clearTimeout(timer);
+      return data;
+    }, function (err) {
+      clearTimeout(timer);
+      throw err;
+    });
+  }
+
+  function hasPipeline() {
+    return CONFIG.DATA_URL.indexOf('USERNAME') === -1;
+  }
+
+  function skeleton(list, n) {
+    list.textContent = '';
+    for (var i = 0; i < n; i++) list.appendChild(el('div', 'skeleton'));
+  }
+
+  function errorState(list, retry) {
+    list.textContent = '';
+    var p = el('p', 'radar-error', 'Gagal memuat data. ');
+    var b = el('button', 'retry', 'Coba lagi');
+    b.type = 'button';
+    b.addEventListener('click', retry);
+    p.appendChild(b);
+    list.appendChild(p);
+  }
+
+  function renderItems(list, items, metaFn) {
+    list.textContent = '';
+    if (!items || !items.length) {
+      list.appendChild(el('p', 'empty', 'Belum ada data.'));
+      return;
+    }
+    items.forEach(function (it) {
+      var href = safeUrl(it.url);
+      var a = el('a', 'src-item');
+      a.href = href || '#';
+      if (href) { a.target = '_blank'; a.rel = 'noopener nofollow'; }
+      var image = safeUrl(it.image);
+      if (image) {
+        var img = el('img', 'src-thumb');
+        img.src = image;
+        img.alt = '';
+        img.loading = 'lazy';
+        img.width = 30;
+        img.height = 30;
+        a.appendChild(img);
+      }
+      var body = el('span', 'src-item-body');
+      body.appendChild(el('span', 'src-item-title', it.title || 'Tanpa judul'));
+      var meta = metaFn ? metaFn(it) : '';
+      if (meta) body.appendChild(el('span', 'src-item-meta', meta));
+      a.appendChild(body);
+      list.appendChild(a);
+    });
+  }
+
+  /* ============================================================
+   * Sumber: Hacker News (Algolia API, CORS terbuka)
+   * ============================================================ */
+  var HN = (function () {
+    var API = 'https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=6';
+    function meta(it) { return (it.points || 0) + ' poin · ' + (it.comments || 0) + ' komentar'; }
+    function load(list) {
+      var cached = Cache.get('hn', CONFIG.TTL.hn);
+      if (cached) return renderItems(list, cached, meta);
+      skeleton(list, 3);
+      fetchJSON(API, CONFIG.TIMEOUT).then(function (data) {
+        var items = (data.hits || []).filter(function (h) { return h.title || h.story_title; })
+          .slice(0, 5).map(function (h) {
+            return {
+              title: h.title || h.story_title,
+              url: h.url || ('https://news.ycombinator.com/item?id=' + h.objectID),
+              points: h.points,
+              comments: h.num_comments
+            };
+          });
+        Cache.set('hn', items);
+        renderItems(list, items, meta);
+      }).catch(function () { errorState(list, function () { load(list); }); });
+    }
+    return { load: load };
+  })();
+
+  /* ============================================================
+   * Sumber: GitHub Trending (Search API)
+   * ============================================================ */
+  var GitHub = (function () {
+    function apiUrl() {
+      var since = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+      var q = encodeURIComponent('created:>' + since + ' topic:ai stars:>15');
+      return 'https://api.github.com/search/repositories?q=' + q + '&sort=stars&order=desc&per_page=6';
+    }
+    function meta(it) { return '★ ' + (it.stars || 0) + (it.lang ? ' · ' + it.lang : ''); }
+    function load(list) {
+      var cached = Cache.get('github', CONFIG.TTL.github);
+      if (cached) return renderItems(list, cached, meta);
+      skeleton(list, 3);
+      fetchJSON(apiUrl(), CONFIG.TIMEOUT).then(function (data) {
+        var items = (data.items || []).slice(0, 5).map(function (r) {
+          return { title: r.full_name, url: r.html_url, stars: r.stargazers_count, lang: r.language };
+        });
+        Cache.set('github', items);
+        renderItems(list, items, meta);
+      }).catch(function () { errorState(list, function () { load(list); }); });
+    }
+    return { load: load };
+  })();
+
+  /* ============================================================
+   * Sumber: Dev.to (API publik, CORS terbuka)
+   * ============================================================ */
+  var DevTo = (function () {
+    var API = 'https://dev.to/api/articles?tag=ai&top=7&per_page=6';
+    function meta(it) { return (it.author ? '@' + it.author : 'Dev.to') + ' · ' + (it.minutes || 1) + ' menit baca'; }
+    function load(list) {
+      var cached = Cache.get('devto', CONFIG.TTL.devto);
+      if (cached) return renderItems(list, cached, meta);
+      skeleton(list, 3);
+      fetchJSON(API, CONFIG.TIMEOUT).then(function (data) {
+        var items = (data || []).slice(0, 5).map(function (a) {
+          return {
+            title: a.title,
+            url: a.url,
+            author: a.user && a.user.name,
+            minutes: a.reading_time_minutes
+          };
+        });
+        Cache.set('devto', items);
+        renderItems(list, items, meta);
+      }).catch(function () { errorState(list, function () { load(list); }); });
+    }
+    return { load: load };
+  })();
+
+  /* ============================================================
+   * Pipeline JSON (ditulis radar-pipeline ke GitHub Pages)
+   * ============================================================ */
+  var Pipeline = (function () {
+    var pending = null;
+    function load() {
+      if (!hasPipeline()) return Promise.reject(new Error('DATA_URL belum dikonfigurasi'));
+      if (pending) return pending;
+      var cached = Cache.get('pipeline', CONFIG.TTL.pipeline);
+      if (cached) return Promise.resolve(cached);
+      pending = fetchJSON(CONFIG.DATA_URL, CONFIG.TIMEOUT).then(function (data) {
+        Cache.set('pipeline', data);
+        pending = null;
+        return data;
+      }, function (err) {
+        pending = null;
+        throw err;
+      });
+      return pending;
+    }
+    return { load: load };
+  })();
+
+  function pipelineList(list, key, label, metaFn) {
+    if (!hasPipeline()) {
+      list.textContent = '';
+      list.appendChild(el('p', 'empty', 'Menunggu pipeline aktif.'));
+      return;
+    }
+    var cached = Cache.get(key, CONFIG.TTL.pipeline);
+    if (cached) return renderItems(list, cached, metaFn);
+    skeleton(list, 3);
+    Pipeline.load().then(function (data) {
+      var items = (data[key] || []).slice(0, 5);
+      Cache.set(key, items);
+      renderItems(list, items, metaFn);
+    }).catch(function () { errorState(list, function () { pipelineList(list, key, label, metaFn); }); });
+  }
+
+  /* ============================================================
+   * Sumber: Reddit (via pipeline, RSS tidak CORS)
+   * ============================================================ */
+  var Reddit = (function () {
+    function meta(it) { return it.sub ? 'r/' + it.sub : 'Reddit'; }
+    function load(list) { pipelineList(list, 'reddit', 'Reddit', meta); }
+    return { load: load };
+  })();
+
+  /* ============================================================
+   * Sumber: YouTube (via pipeline, butuh API key)
+   * ============================================================ */
+  var YouTube = (function () {
+    function meta(it) { return it.channel || 'YouTube'; }
+    function load(list) { pipelineList(list, 'youtube', 'YouTube', meta); }
+    return { load: load };
+  })();
+
+  /* ============================================================
+   * Ticker "Trending Now"
+   * ============================================================ */
+  var Ticker = (function () {
+    function add(track, item, hidden) {
+      var a = el('a', 'ticker-item', item.title || '');
+      var href = safeUrl(item.url);
+      if (href) { a.href = href; a.target = '_blank'; a.rel = 'noopener nofollow'; }
+      if (hidden) { a.setAttribute('aria-hidden', 'true'); a.tabIndex = -1; }
+      track.appendChild(a);
+    }
+    function render(items) {
+      var track = document.getElementById('ticker-track');
+      if (!track || !items || !items.length) return;
+      track.textContent = '';
+      items.forEach(function (it) { add(track, it, false); });
+      items.forEach(function (it) { add(track, it, true); });
+    }
+    function load() {
+      if (!hasPipeline()) return;
+      var cached = Cache.get('ticker', CONFIG.TTL.ticker);
+      if (cached) return render(cached);
+      Pipeline.load().then(function (data) {
+        var items = (data.trending || []).slice(0, 8);
+        Cache.set('ticker', items);
+        render(items);
+      }).catch(function () { /* biarkan teks statis bawaan */ });
+    }
+    return { load: load, render: render };
+  })();
+
+  /* ============================================================
+   * lazyLoad(): IntersectionObserver
+   * ============================================================ */
+  var Lazy = (function () {
+    var tasks = {};
+    function register(name, fn) { tasks[name] = fn; }
+    function run(node) {
+      var name = node.getAttribute('data-lazy');
+      if (name && tasks[name]) {
+        var fn = tasks[name];
+        delete tasks[name];
+        fn(node);
+      }
+    }
+    function init() {
+      var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-lazy]'));
+      if (!('IntersectionObserver' in window)) { nodes.forEach(run); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { run(entry.target); io.unobserve(entry.target); }
+        });
+      }, { rootMargin: '240px 0px' });
+      nodes.forEach(function (n) { io.observe(n); });
+    }
+    return { register: register, init: init };
+  })();
+
+  /* ============================================================
+   * Tema terang/gelap
+   * ============================================================ */
+  var Theme = (function () {
+    var KEY = 'radar-theme';
+    function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    function apply(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0f17' : '#f6f7fb');
+      var btn = document.getElementById('theme-toggle');
+      if (btn) {
+        btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+        btn.setAttribute('aria-label', theme === 'dark' ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+      }
+    }
+    function init() {
+      var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+      var theme = stored() || (mq && mq.matches ? 'dark' : 'light');
+      apply(theme);
+      var btn = document.getElementById('theme-toggle');
+      if (btn) btn.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem(KEY, next); } catch (e) {}
+        apply(next);
+      });
+      if (mq && mq.addEventListener) mq.addEventListener('change', function (e) {
+        if (!stored()) apply(e.matches ? 'dark' : 'light');
+      });
+    }
+    return { init: init };
+  })();
+
+  /* ============================================================
+   * Menu mobile
+   * ============================================================ */
+  function initMenu() {
+    var btn = document.getElementById('menu-toggle');
+    var nav = document.getElementById('site-menu');
+    if (!btn || !nav) return;
+    function setOpen(open) {
+      nav.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    }
+    btn.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+    nav.addEventListener('click', function (e) {
+      if (e.target && e.target.tagName === 'A') setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
+    });
+  }
+
+  /* ============================================================
+   * Grid sumber di homepage
+   * ============================================================ */
+  function initGrid() {
+    var grid = document.getElementById('radar-grid');
+    if (!grid) return;
+    var defs = [
+      { id: 'hn', title: 'Hacker News', load: HN.load },
+      { id: 'github', title: 'GitHub Trending', load: GitHub.load },
+      { id: 'reddit', title: 'Reddit', load: Reddit.load },
+      { id: 'youtube', title: 'YouTube', load: YouTube.load },
+      { id: 'devto', title: 'Dev.to', load: DevTo.load }
+    ];
+    defs.forEach(function (def) {
+      var col = el('section', 'source-col');
+      col.setAttribute('aria-label', def.title);
+      col.appendChild(el('h2', 'source-title', def.title));
+      var list = el('div', 'source-list');
+      col.appendChild(list);
+      grid.appendChild(col);
+      Lazy.register('src-' + def.id, function () { def.load(list); });
+      col.setAttribute('data-lazy', 'src-' + def.id);
+    });
+  }
+
+  /* ============================================================
+   * Related posts (feed by label, json-in-script)
+   * ============================================================ */
+  function initRelated() {
+    var box = document.getElementById('related-posts');
+    var list = document.getElementById('related-list');
+    if (!box || !list) return;
+    var labelEl = document.querySelector('.post-labels a');
+    if (!labelEl) { box.hidden = true; return; }
+    var match = labelEl.href.match(/\/search\/label\/([^?&#]+)/);
+    if (!match) { box.hidden = true; return; }
+    var label = decodeURIComponent(match[1]);
+    var callback = 'radarRelated';
+    window[callback] = function (json) {
+      var entries = (json && json.feed && json.feed.entry) || [];
+      var count = 0;
+      entries.forEach(function (entry) {
+        if (count >= 4) return;
+        var url = '';
+        (entry.link || []).forEach(function (l) { if (l.rel === 'alternate') url = l.href; });
+        if (!url || url === location.href) return;
+        var li = el('li');
+        var a = el('a', 'related-link', entry.title && entry.title.$t ? entry.title.$t : 'Artikel');
+        a.href = url;
+        li.appendChild(a);
+        list.appendChild(li);
+        count++;
+      });
+      if (!count) box.hidden = true;
+    };
+    var s = document.createElement('script');
+    s.src = location.protocol + '//' + location.hostname + '/feeds/posts/summary/-/' + encodeURIComponent(label) + '?alt=json-in-script&callback=' + callback + '&max-results=6';
+    s.async = true;
+    s.onerror = function () { box.hidden = true; };
+    document.body.appendChild(s);
+  }
+
+  /* ============================================================
+   * Kotak "Sumber Asli": ambil tautan eksternal pertama di post
+   * ============================================================ */
+  function initSourceBox() {
+    var body = document.getElementById('post-body');
+    var box = document.getElementById('source-box');
+    var link = document.getElementById('source-link');
+    if (!body || !box || !link) return;
+    var anchors = body.querySelectorAll('a[href^="http"]');
+    for (var i = 0; i < anchors.length; i++) {
+      var href = anchors[i].href;
+      if (href.indexOf(location.hostname) === -1) {
+        link.href = href;
+        link.textContent = 'Buka sumber: ' + (anchors[i].textContent || anchors[i].hostname).trim().slice(0, 60);
+        box.hidden = false;
+        return;
+      }
+    }
+    box.hidden = true;
+  }
+
+  /* ============================================================
+   * Tombol share
+   * ============================================================ */
+  function initShare() {
+    var wrap = document.getElementById('share');
+    if (!wrap) return;
+    var url = encodeURIComponent(location.href);
+    var title = encodeURIComponent(document.title);
+    var map = {
+      x: 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title,
+      fb: 'https://www.facebook.com/sharer/sharer.php?u=' + url,
+      tg: 'https://t.me/share/url?url=' + url + '&text=' + title,
+      wa: 'https://wa.me/?text=' + title + '%20' + url
+    };
+    Array.prototype.forEach.call(wrap.querySelectorAll('[data-share]'), function (btn) {
+      var kind = btn.getAttribute('data-share');
+      if (kind === 'copy') {
+        btn.addEventListener('click', function () {
+          var original = btn.textContent;
+          var done = function () {
+            btn.textContent = 'Tersalin!';
+            setTimeout(function () { btn.textContent = original; }, 1500);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(location.href).then(done, done);
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = location.href;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+          }
+        });
+        return;
+      }
+      if (map[kind]) {
+        btn.href = map[kind];
+        btn.target = '_blank';
+        btn.rel = 'noopener nofollow';
+      }
+    });
+  }
+
+  /* ============================================================
+   * Gambar kartu: pakai gambar pertama dari isi post
+   * ============================================================ */
+  function initCardMedia() {
+    Array.prototype.forEach.call(document.querySelectorAll('.post-card'), function (card) {
+      var snippet = card.querySelector('.card-snippet');
+      if (!snippet) return;
+      var img = snippet.querySelector('img');
+      if (!img) return;
+      img.loading = 'lazy';
+      if (!img.alt) img.alt = '';
+      var media = el('div', 'card-media');
+      media.appendChild(img);
+      card.insertBefore(media, card.firstChild);
+    });
+  }
+
+  /* ============================================================
+   * Boot
+   * ============================================================ */
+  function boot() {
+    Theme.init();
+    initMenu();
+    initCardMedia();
+    initGrid();
+    Lazy.init();
+    Ticker.load();
+    initRelated();
+    initSourceBox();
+    initShare();
+    var year = document.getElementById('year');
+    if (year) year.textContent = String(new Date().getFullYear());
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+})();
+//]]>
+</script>
+</body>
+</html>
