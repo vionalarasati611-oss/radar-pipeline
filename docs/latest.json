@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-16T18:41:18.788Z",
+  "generatedAt": "2026-12-16T21:36:54.308Z",
   "trending": [
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Hacker News"
-    },
     {
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -14,6 +9,16 @@
     {
       "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News"
     },
     {
@@ -35,21 +40,9 @@
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
       "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "source": "Dev.to"
-    },
-    {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev.to"
     }
   ],
   "hn": [
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=krebsonsecurity.com&sz=64"
-    },
     {
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -63,6 +56,20 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.allstate.com&sz=64"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     }
   ],
   "github": [
