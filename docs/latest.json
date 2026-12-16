@@ -1,10 +1,30 @@
 {
-  "generatedAt": "2026-12-16T15:39:48.517Z",
+  "generatedAt": "2026-12-16T18:41:18.788Z",
   "trending": [
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News"
+    },
     {
       "title": "MANMAY01-bug/local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "source": "Dev.to"
     },
     {
       "title": "d3xvn/pawn",
@@ -17,32 +37,34 @@
       "source": "Dev.to"
     },
     {
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "source": "Dev.to"
-    },
-    {
       "title": "I Just Wanted a Browser Translator That Felt Right ☕",
       "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
       "source": "Dev.to"
-    },
-    {
-      "title": "MassLab-SII/WorldAAKit",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "The 36 Stratagems: Beyond the Final Page",
-      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "source": "Dev.to"
-    },
-    {
-      "title": "The Keynote Had Me at Hello",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "source": "Dev.to"
     }
   ],
-  "hn": [],
+  "hn": [
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=krebsonsecurity.com&sz=64"
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=blog.google&sz=64"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64"
+    }
+  ],
   "github": [
     {
       "title": "MANMAY01-bug/local-llm-chat-ui",
@@ -70,18 +92,18 @@
   "youtube": [],
   "devto": [
     {
-      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-      "source": "Dev.to",
-      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png"
-    },
-    {
       "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
       "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
       "source": "Dev.to",
       "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png"
+    },
+    {
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "source": "Dev.to",
+      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7djg1qj9yd2pl6mxgp66.png"
     },
     {
       "title": "I Just Wanted a Browser Translator That Felt Right ☕",
