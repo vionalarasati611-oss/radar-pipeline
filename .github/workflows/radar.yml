@@ -1,0 +1,64 @@
+name: Radar Pipeline
+
+on:
+  schedule:
+    # Tiap 3 jam (UTC). Posting digest hanya pada jam tayang WIB (lihat PUBLISH_HOURS_WIB).
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      force_publish:
+        description: 'Paksa publish di luar jam tayang (draft tetap aman)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Jalankan pipeline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          BLOGGER_DRAFT: 'true'
+          MAX_POSTS_PER_DAY: '3'
+          PUBLISH_HOURS_WIB: '7,13,19'
+          FORCE_PUBLISH: ${{ inputs.force_publish || 'false' }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: npm start
+
+      - name: Simpan data
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/posted.json docs/latest.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan data."
+          else
+            git commit -m "chore: update radar data [skip ci]"
+            git push
+          fi

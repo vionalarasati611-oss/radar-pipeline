@@ -1,0 +1,17 @@
+{
+  "name": "radar-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline agregator Prompt Studio Radar: ambil -> skor -> filter -> dedup -> ringkas -> digest -> publish Blogger",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dry": "node src/index.js --dry-run"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.4.1"
+  }
+}
