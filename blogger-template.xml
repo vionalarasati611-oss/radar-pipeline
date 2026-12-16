@@ -32,6 +32,7 @@
 
   <meta content='summary_large_image' name='twitter:card'/>
   <meta expr:content='data:blog.pageTitle' name='twitter:title'/>
+  <meta content='ca-pub-1373845735460753' name='google-adsense-account'/>
 
   <link href='https://hn.algolia.com' rel='preconnect'/>
   <link href='https://api.github.com' rel='preconnect'/>
