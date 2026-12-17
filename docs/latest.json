@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T09:46:42.265Z",
+  "generatedAt": "2026-12-17T12:47:45.724Z",
   "trending": [
     {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev.to"
+      "title": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "GitHub Trending"
     },
     {
       "title": "The Third Cup: Less Is More",
@@ -22,28 +22,35 @@
       "source": "Dev.to"
     },
     {
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "source": "Dev.to"
+    },
+    {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "source": "Dev.to"
-    },
-    {
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "source": "Dev.to"
-    },
-    {
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
       "source": "Dev.to"
     },
     {
       "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
       "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
       "source": "Dev.to"
+    },
+    {
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "source": "Dev.to"
     }
   ],
   "hn": [],
   "github": [
+    {
+      "title": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "GitHub Trending",
+      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
+      "image": "https://opengraph.githubassets.com/1/xuliang2024/lowb"
+    },
     {
       "title": "MassLab-SII/WorldAAKit",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
@@ -55,13 +62,6 @@
   "reddit": [],
   "youtube": [],
   "devto": [
-    {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev.to",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png"
-    },
     {
       "title": "The Third Cup: Less Is More",
       "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
@@ -77,6 +77,13 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png"
     },
     {
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "source": "Dev.to",
+      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png"
+    },
+    {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
       "source": "Dev.to",
@@ -84,11 +91,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif"
     },
     {
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
       "source": "Dev.to",
-      "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8jgz9j5rng5zraajot38.png"
+      "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png"
     }
   ]
 }

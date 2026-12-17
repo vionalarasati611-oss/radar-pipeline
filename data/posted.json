@@ -74,10 +74,35 @@
       "url": "https://github.com/d3xvn/pawn",
       "title": "d3xvn/pawn",
       "date": "2026-12-17"
+    },
+    "4736e12329d686fe": {
+      "url": "https://github.com/xuliang2024/lowb",
+      "title": "xuliang2024/lowb",
+      "date": "2026-12-17"
+    },
+    "4a372049f2b75618": {
+      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+      "title": "The Third Cup: Less Is More",
+      "date": "2026-12-17"
+    },
+    "071e01038f936185": {
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "title": "MassLab-SII/WorldAAKit",
+      "date": "2026-12-17"
+    },
+    "cad4f5fcfae54223": {
+      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "date": "2026-12-17"
+    },
+    "52c6778481d3ae51": {
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "date": "2026-12-17"
     }
   },
   "postsByDate": {
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 3
   }
 }
