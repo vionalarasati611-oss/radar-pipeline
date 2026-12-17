@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:47:45.724Z",
+  "generatedAt": "2026-12-17T15:38:38.493Z",
   "trending": [
-    {
-      "title": "xuliang2024/lowb",
-      "url": "https://github.com/xuliang2024/lowb",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "The Third Cup: Less Is More",
-      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "source": "Dev.to"
-    },
-    {
-      "title": "MassLab-SII/WorldAAKit",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "source": "Dev.to"
-    },
-    {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev.to"
-    },
     {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
@@ -40,49 +15,23 @@
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
       "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
       "source": "Dev.to"
+    },
+    {
+      "title": "lion city sailors fc",
+      "url": "https://trends.google.com/trending/rss?geo=ID",
+      "source": "Google Trends"
+    },
+    {
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "source": "Dev.to"
     }
   ],
   "hn": [],
-  "github": [
-    {
-      "title": "xuliang2024/lowb",
-      "url": "https://github.com/xuliang2024/lowb",
-      "source": "GitHub Trending",
-      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API…",
-      "image": "https://opengraph.githubassets.com/1/xuliang2024/lowb"
-    },
-    {
-      "title": "MassLab-SII/WorldAAKit",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "source": "GitHub Trending",
-      "summary": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and rob…",
-      "image": "https://opengraph.githubassets.com/1/MassLab-SII/WorldAAKit"
-    }
-  ],
+  "github": [],
   "reddit": [],
   "youtube": [],
   "devto": [
-    {
-      "title": "The Third Cup: Less Is More",
-      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "source": "Dev.to",
-      "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go. Lena arrived earlier...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5jr6nhr4ttq4ksllbx0t.png"
-    },
-    {
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "source": "Dev.to",
-      "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steer…",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png"
-    },
-    {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "source": "Dev.to",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F73iuys24431onw4f0ed9.png"
-    },
     {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
@@ -96,6 +45,20 @@
       "source": "Dev.to",
       "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png"
+    },
+    {
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "source": "Dev.to",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge! We asked you to...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9d65jcki5n0s7onlqe7z.png"
+    },
+    {
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "source": "Dev.to",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg"
     }
   ]
 }
