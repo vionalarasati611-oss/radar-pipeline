@@ -24,9 +24,35 @@
       "url": "https://github.com/DominikScholz/walzer",
       "title": "DominikScholz/walzer",
       "date": "2026-12-16"
+    },
+    "624afa75f327c5f9": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Gemini Titanium",
+      "date": "2026-12-17"
+    },
+    "32376f983eb9989b": {
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "title": "I don't want your goddamn Claude output",
+      "date": "2026-12-17"
+    },
+    "137ac446390a37cd": {
+      "url": "https://www.allstate.com/serviceupdate",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "date": "2026-12-17"
+    },
+    "d753bf71acade803": {
+      "url": "https://github.com/saadkamal/opensky",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "date": "2026-12-17"
+    },
+    "d1d50c1b2152b1e2": {
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "AI undermines decades of research on effective problem solving",
+      "date": "2026-12-17"
     }
   },
   "postsByDate": {
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
   }
 }
