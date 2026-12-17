@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-17T15:38:38.493Z",
+  "generatedAt": "2026-12-17T18:41:05.448Z",
   "trending": [
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News"
+    },
     {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
@@ -17,17 +22,20 @@
       "source": "Dev.to"
     },
     {
-      "title": "lion city sailors fc",
-      "url": "https://trends.google.com/trending/rss?geo=ID",
-      "source": "Google Trends"
-    },
-    {
       "title": "Losing a Hackathon Is Cheap: Study the Winners",
       "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
       "source": "Dev.to"
     }
   ],
-  "hn": [],
+  "hn": [
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "summary": "My prompt Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be e…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    }
+  ],
   "github": [],
   "reddit": [],
   "youtube": [],
