@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-17T21:37:10.108Z",
+  "generatedAt": "2026-12-18T00:52:50.151Z",
   "trending": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News"
+    },
     {
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
@@ -12,18 +17,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News"
-    },
-    {
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News"
     },
     {
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
       "source": "Dev.to"
     },
     {
@@ -37,12 +37,19 @@
       "source": "Dev.to"
     },
     {
-      "title": "braga vs egnatia",
+      "title": "francesco bagnaia",
       "url": "https://trends.google.com/trending/rss?geo=ID",
       "source": "Google Trends"
     }
   ],
   "hn": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=64"
+    },
     {
       "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
@@ -58,13 +65,6 @@
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=64"
-    },
-    {
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "source": "Hacker News",
@@ -77,11 +77,11 @@
   "youtube": [],
   "devto": [
     {
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
       "source": "Dev.to",
-      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg"
+      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png"
     },
     {
       "title": "The Keynote Had Me at Hello",

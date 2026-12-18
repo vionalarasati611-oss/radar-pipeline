@@ -99,10 +99,36 @@
       "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
       "title": "I Just Wanted a Browser Translator That Felt Right ☕",
       "date": "2026-12-17"
+    },
+    "12be5a024826a820": {
+      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Mistral 5 Nano and Flash",
+      "date": "2026-12-18"
+    },
+    "3d390c18efc3bce3": {
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "date": "2026-12-18"
+    },
+    "2d5691fa8074f856": {
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "date": "2026-12-18"
+    },
+    "699859a80f98f8df": {
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Claude Conjectures",
+      "date": "2026-12-18"
+    },
+    "a85fc0749bb16577": {
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "date": "2026-12-18"
     }
   },
   "postsByDate": {
     "2026-12-16": 1,
-    "2026-12-17": 3
+    "2026-12-17": 3,
+    "2026-12-18": 1
   }
 }
