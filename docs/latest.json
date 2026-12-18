@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-18T18:43:30.403Z",
+  "generatedAt": "2026-12-18T21:34:01.553Z",
   "trending": [
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News"
     },
     {
@@ -15,15 +20,27 @@
       "title": "ftooling/fcode",
       "url": "https://github.com/ftooling/fcode",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "Dev.to"
     }
   ],
   "hn": [
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.terra.security&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=blog.google&sz=64"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
       "title": "Gmail \"Send as\" for third-party accounts is staying",
@@ -44,5 +61,13 @@
   ],
   "reddit": [],
   "youtube": [],
-  "devto": []
+  "devto": [
+    {
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "Dev.to",
+      "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg"
+    }
+  ]
 }
