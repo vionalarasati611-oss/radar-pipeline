@@ -1,30 +1,10 @@
 {
-  "generatedAt": "2026-12-18T00:52:50.151Z",
+  "generatedAt": "2026-12-18T03:43:50.105Z",
   "trending": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
       "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "source": "Dev.to"
     },
     {
       "title": "The Keynote Had Me at Hello",
@@ -37,52 +17,24 @@
       "source": "Dev.to"
     },
     {
-      "title": "francesco bagnaia",
-      "url": "https://trends.google.com/trending/rss?geo=ID",
-      "source": "Google Trends"
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "source": "Dev.to"
     }
   ],
   "hn": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
       "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=64"
-    },
-    {
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "source": "Hacker News",
-      "summary": "My prompt Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be e…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News",
-      "summary": "Hey, Long time lurker here. I simply don t know where to ask for advice. My company s billing email, where ALL subscriptions and bills land…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.anthropic.com&sz=64"
+      "summary": "https: jmail.world jshred",
+      "image": "https://www.google.com/s2/favicons?domain=thijs.net&sz=64"
     }
   ],
   "github": [],
   "reddit": [],
   "youtube": [],
   "devto": [
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "source": "Dev.to",
-      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png"
-    },
     {
       "title": "The Keynote Had Me at Hello",
       "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
