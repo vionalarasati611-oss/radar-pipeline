@@ -1,60 +1,23 @@
 {
-  "generatedAt": "2026-12-18T06:53:28.915Z",
+  "generatedAt": "2026-12-18T09:45:08.594Z",
   "trending": [
     {
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Keynote Had Me at Hello",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "source": "Dev.to"
-    },
-    {
-      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
-      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
-      "source": "Dev.to"
-    },
-    {
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
       "source": "Dev.to"
     }
   ],
-  "hn": [
-    {
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "source": "Hacker News",
-      "summary": "https: jmail.world jshred",
-      "image": "https://www.google.com/s2/favicons?domain=thijs.net&sz=64"
-    }
-  ],
+  "hn": [],
   "github": [],
   "reddit": [],
   "youtube": [],
   "devto": [
     {
-      "title": "The Keynote Had Me at Hello",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
       "source": "Dev.to",
-      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds. TL;DR: At DevFest...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d9dh2rkpoz83fvlra3v.gif"
-    },
-    {
-      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
-      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
-      "source": "Dev.to",
-      "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png"
-    },
-    {
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-      "source": "Dev.to",
-      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70mj06icwoxipkdgdevu.jpeg"
+      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg"
     }
   ]
 }
