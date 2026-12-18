@@ -1,8 +1,47 @@
 {
-  "generatedAt": "2026-12-18T15:37:08.555Z",
-  "trending": [],
-  "hn": [],
-  "github": [],
+  "generatedAt": "2026-12-18T18:43:30.403Z",
+  "trending": [
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News"
+    },
+    {
+      "title": "ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "source": "GitHub Trending"
+    }
+  ],
+  "hn": [
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.terra.security&sz=64"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=64"
+    }
+  ],
+  "github": [
+    {
+      "title": "ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "source": "GitHub Trending",
+      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "image": "https://opengraph.githubassets.com/1/ftooling/fcode"
+    }
+  ],
   "reddit": [],
   "youtube": [],
   "devto": []
