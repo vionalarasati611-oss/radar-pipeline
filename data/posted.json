@@ -179,12 +179,32 @@
       "url": "https://news.ycombinator.com/item?id=50950472",
       "title": "Ask HN: Should HN have its own /meet page?",
       "date": "2026-12-19"
+    },
+    "d6aa18c5f02ff355": {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "date": "2026-12-19"
+    },
+    "316b1e8d862ccac3": {
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "date": "2026-12-19"
+    },
+    "6a3fe99e219302a0": {
+      "url": "https://github.com/ftooling/fcode",
+      "title": "ftooling/fcode",
+      "date": "2026-12-19"
+    },
+    "a1256c26adc9ceb9": {
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "date": "2026-12-19"
     }
   },
   "postsByDate": {
     "2026-12-16": 1,
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }
