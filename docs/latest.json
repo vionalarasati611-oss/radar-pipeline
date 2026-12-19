@@ -1,61 +1,9 @@
 {
-  "generatedAt": "2026-12-19T06:46:05.219Z",
-  "trending": [
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ftooling/fcode",
-      "url": "https://github.com/ftooling/fcode",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
-      "source": "Dev.to"
-    }
-  ],
-  "hn": [
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.anthropic.com&sz=64"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=modulovalue.com&sz=64"
-    }
-  ],
-  "github": [
-    {
-      "title": "ftooling/fcode",
-      "url": "https://github.com/ftooling/fcode",
-      "source": "GitHub Trending",
-      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "image": "https://opengraph.githubassets.com/1/ftooling/fcode"
-    }
-  ],
+  "generatedAt": "2026-12-19T09:36:15.685Z",
+  "trending": [],
+  "hn": [],
+  "github": [],
   "reddit": [],
   "youtube": [],
-  "devto": [
-    {
-      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
-      "source": "Dev.to",
-      "summary": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png"
-    }
-  ]
+  "devto": []
 }
