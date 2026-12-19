@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:34:01.553Z",
+  "generatedAt": "2026-12-19T00:52:10.102Z",
   "trending": [
     {
       "title": "Gemini Helium",
@@ -12,8 +12,18 @@
       "source": "Hacker News"
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
       "source": "Hacker News"
     },
     {
@@ -22,8 +32,8 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "Execution Is Cheap Now. Attention Isn't.",
-      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
       "source": "Dev.to"
     }
   ],
@@ -43,11 +53,25 @@
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=support.google.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=hamel.dev&sz=64"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "source": "Hacker News",
+      "summary": "meet.hn creator here. With meet.hn trending again ( https: news.ycombinator.com item?id=50947153 ), I d like to discuss adding meet to HN i…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
   "github": [
@@ -63,11 +87,11 @@
   "youtube": [],
   "devto": [
     {
-      "title": "Execution Is Cheap Now. Attention Isn't.",
-      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
       "source": "Dev.to",
-      "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg"
+      "summary": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbnrhpw8wnkxc4z4obqjq.png"
     }
   ]
 }

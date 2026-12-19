@@ -154,11 +154,37 @@
       "url": "https://trends.google.com/trending/rss?geo=ID",
       "title": "viettel fc vs hoang anh gia lai",
       "date": "2026-12-18"
+    },
+    "bbc9f70e777a5d3f": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Gemini Helium",
+      "date": "2026-12-19"
+    },
+    "496e24f305498e1d": {
+      "url": "https://github.com/anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
+      "date": "2026-12-19"
+    },
+    "259b49d0f833a9c1": {
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "date": "2026-12-19"
+    },
+    "59a3bc9939b05d6b": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "date": "2026-12-19"
+    },
+    "742a545ebc32d344": {
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "date": "2026-12-19"
     }
   },
   "postsByDate": {
     "2026-12-16": 1,
     "2026-12-17": 3,
-    "2026-12-18": 3
+    "2026-12-18": 3,
+    "2026-12-19": 1
   }
 }
