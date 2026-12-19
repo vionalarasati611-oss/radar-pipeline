@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-19T18:35:25.110Z",
+  "generatedAt": "2026-12-19T21:28:15.616Z",
   "trending": [
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News"
     },
     {
@@ -12,9 +17,14 @@
       "source": "Hacker News"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News"
+    },
+    {
+      "title": "gmidave/ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
@@ -22,8 +32,15 @@
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
-      "summary": "",
+      "summary": "https: twitter.com ylecun status 2134295429923676256",
       "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
@@ -33,14 +50,22 @@
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+      "summary": "I m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
-  "github": [],
+  "github": [
+    {
+      "title": "gmidave/ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "source": "GitHub Trending",
+      "summary": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "image": "https://opengraph.githubassets.com/1/gmidave/ai-motion-studio"
+    }
+  ],
   "reddit": [],
   "youtube": [],
   "devto": []
