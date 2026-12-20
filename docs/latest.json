@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:45:09.809Z",
+  "generatedAt": "2026-12-20T21:45:57.169Z",
   "trending": [
     {
       "title": "Block Anthropic traffic from your websites",
@@ -12,8 +12,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "source": "Hacker News"
     },
     {
@@ -43,11 +48,18 @@
       "image": "https://www.google.com/s2/favicons?domain=colinhacks.com&sz=64"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
       "source": "Hacker News",
-      "summary": "https: github.com openai math tree 82134501e62799757b9ca899...",
-      "image": "https://www.google.com/s2/favicons?domain=www.alphaxiv.org&sz=64"
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https: news.ycombinator.com item?id=46297348 2025…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=64"
     }
   ],
   "github": [
