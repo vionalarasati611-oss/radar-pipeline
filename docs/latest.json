@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-20T00:47:38.217Z",
+  "generatedAt": "2026-12-20T03:38:54.878Z",
   "trending": [
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News"
-    },
     {
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -44,39 +19,11 @@
   ],
   "hn": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "summary": "https: twitter.com ylecun status 2134295429923676256",
-      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and bloc…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "summary": "I m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News",
-      "summary": "I offer services - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consult…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=lukasschwab.me&sz=64"
     }
   ],
   "github": [
