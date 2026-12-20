@@ -199,12 +199,38 @@
       "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
       "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
       "date": "2026-12-19"
+    },
+    "5e63ddd64ea6a6dd": {
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "date": "2026-12-20"
+    },
+    "da8a37e0b4973d67": {
+      "url": "https://github.com/the-shop/mitnc",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "date": "2026-12-20"
+    },
+    "6a0ffece644964cf": {
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "date": "2026-12-20"
+    },
+    "74ceec1c306f237a": {
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "date": "2026-12-20"
+    },
+    "db679f147341e517": {
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "date": "2026-12-20"
     }
   },
   "postsByDate": {
     "2026-12-16": 1,
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   }
 }

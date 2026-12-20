@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:28:15.616Z",
+  "generatedAt": "2026-12-20T00:47:38.217Z",
   "trending": [
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -17,13 +17,28 @@
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News"
     },
     {
       "title": "gmidave/ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "bharinosha/best-ai-stocks",
+      "url": "https://github.com/bharinosha/best-ai-stocks",
       "source": "GitHub Trending"
     }
   ],
@@ -50,10 +65,17 @@
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
       "summary": "I m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "Hacker News",
+      "summary": "I offer services - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consult…",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
@@ -64,6 +86,13 @@
       "source": "GitHub Trending",
       "summary": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
       "image": "https://opengraph.githubassets.com/1/gmidave/ai-motion-studio"
+    },
+    {
+      "title": "bharinosha/best-ai-stocks",
+      "url": "https://github.com/bharinosha/best-ai-stocks",
+      "source": "GitHub Trending",
+      "summary": "Best AI stocks — open-source ranker that scores US AI stocks on growth, profitability, momentum and valuation. No API key.",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/best-ai-stocks"
     }
   ],
   "reddit": [],
