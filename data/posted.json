@@ -224,6 +224,21 @@
       "url": "https://news.ycombinator.com/item?id=50968901",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "date": "2026-12-20"
+    },
+    "c26f7d3e6897d4dc": {
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't pay Claude API rates",
+      "date": "2026-12-20"
+    },
+    "e2ac2bbbec19352d": {
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "title": "gmidave/ai-motion-studio",
+      "date": "2026-12-20"
+    },
+    "651eb61b55e9c157": {
+      "url": "https://github.com/bharinosha/best-ai-stocks",
+      "title": "bharinosha/best-ai-stocks",
+      "date": "2026-12-20"
     }
   },
   "postsByDate": {
@@ -231,6 +246,6 @@
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
