@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:35:30.505Z",
+  "generatedAt": "2026-12-20T18:45:09.809Z",
   "trending": [
     {
       "title": "Block Anthropic traffic from your websites",
@@ -10,6 +10,16 @@
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News"
+    },
+    {
+      "title": "vunokfertoas/ai-stocks",
+      "url": "https://github.com/vunokfertoas/ai-stocks",
+      "source": "GitHub Trending"
     },
     {
       "title": "getcheap-dev/get-cheap-ai",
@@ -31,9 +41,23 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=colinhacks.com&sz=64"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "summary": "https: github.com openai math tree 82134501e62799757b9ca899...",
+      "image": "https://www.google.com/s2/favicons?domain=www.alphaxiv.org&sz=64"
     }
   ],
   "github": [
+    {
+      "title": "vunokfertoas/ai-stocks",
+      "url": "https://github.com/vunokfertoas/ai-stocks",
+      "source": "GitHub Trending",
+      "summary": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuatio…",
+      "image": "https://opengraph.githubassets.com/1/vunokfertoas/ai-stocks"
+    },
     {
       "title": "getcheap-dev/get-cheap-ai",
       "url": "https://github.com/getcheap-dev/get-cheap-ai",
