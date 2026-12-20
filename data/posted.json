@@ -239,6 +239,16 @@
       "url": "https://github.com/bharinosha/best-ai-stocks",
       "title": "bharinosha/best-ai-stocks",
       "date": "2026-12-20"
+    },
+    "0d088d3d71c2f9b6": {
+      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "date": "2026-12-20"
+    },
+    "3155b5aca52cdbdc": {
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "title": "Can you prove why your AI declined a customer?",
+      "date": "2026-12-20"
     }
   },
   "postsByDate": {
@@ -246,6 +256,6 @@
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 3
   }
 }
