@@ -1,36 +1,48 @@
 {
-  "generatedAt": "2026-12-20T12:44:27.484Z",
+  "generatedAt": "2026-12-20T15:35:30.505Z",
   "trending": [
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News"
     },
     {
-      "title": "Can you prove why your AI declined a customer?",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "source": "Dev.to"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "Hacker News"
+    },
+    {
+      "title": "getcheap-dev/get-cheap-ai",
+      "url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.daniellitt.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=colinhacks.com&sz=64"
     }
   ],
-  "github": [],
+  "github": [
+    {
+      "title": "getcheap-dev/get-cheap-ai",
+      "url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "source": "GitHub Trending",
+      "summary": "AI中转站推荐｜API中转站测评排行榜",
+      "image": "https://opengraph.githubassets.com/1/getcheap-dev/get-cheap-ai"
+    }
+  ],
   "reddit": [],
   "youtube": [],
-  "devto": [
-    {
-      "title": "Can you prove why your AI declined a customer?",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "source": "Dev.to",
-      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png"
-    }
-  ]
+  "devto": []
 }
