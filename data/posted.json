@@ -249,6 +249,31 @@
       "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
       "title": "Can you prove why your AI declined a customer?",
       "date": "2026-12-20"
+    },
+    "2b167a3b8cac04a7": {
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "Goodbye, Anthropic",
+      "date": "2026-12-21"
+    },
+    "fdee3fd67833330c": {
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "date": "2026-12-21"
+    },
+    "cfe41e9e26c3a777": {
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "date": "2026-12-21"
+    },
+    "aad0480f03307824": {
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "title": "Unexpected goal drift during use of an internal model",
+      "date": "2026-12-21"
+    },
+    "965b4a0a426fcd68": {
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "date": "2026-12-21"
     }
   },
   "postsByDate": {
@@ -256,6 +281,7 @@
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 1
   }
 }

@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-21T09:55:50.059Z",
+  "generatedAt": "2026-12-21T12:54:48.322Z",
   "trending": [
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News"
-    },
     {
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic/",
@@ -22,34 +17,32 @@
       "source": "Hacker News"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News"
-    },
-    {
       "title": "Unexpected goal drift during use of an internal model",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
       "source": "Hacker News"
     },
     {
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "source": "Hacker News"
     },
     {
-      "title": "vunokfertoas/ai-stocks",
-      "url": "https://github.com/vunokfertoas/ai-stocks",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": "Hacker News"
+    },
+    {
+      "title": "embersocket/docs-ai-kit",
+      "url": "https://github.com/embersocket/docs-ai-kit",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "lock2049/nextjs-app-router-kit",
+      "url": "https://github.com/lock2049/nextjs-app-router-kit",
       "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-    },
     {
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic/",
@@ -72,14 +65,35 @@
       "image": "https://www.google.com/s2/favicons?domain=paul.koeck.dev&sz=64"
     },
     {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News",
+      "summary": "https: www.reuters.com business openai-halts-ai-experiment-...",
+      "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
+    },
+    {
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
     }
   ],
   "github": [
+    {
+      "title": "embersocket/docs-ai-kit",
+      "url": "https://github.com/embersocket/docs-ai-kit",
+      "source": "GitHub Trending",
+      "summary": "Production Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "image": "https://opengraph.githubassets.com/1/embersocket/docs-ai-kit"
+    },
+    {
+      "title": "lock2049/nextjs-app-router-kit",
+      "url": "https://github.com/lock2049/nextjs-app-router-kit",
+      "source": "GitHub Trending",
+      "summary": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+      "image": "https://opengraph.githubassets.com/1/lock2049/nextjs-app-router-kit"
+    },
     {
       "title": "vunokfertoas/ai-stocks",
       "url": "https://github.com/vunokfertoas/ai-stocks",
@@ -97,5 +111,13 @@
   ],
   "reddit": [],
   "youtube": [],
-  "devto": []
+  "devto": [
+    {
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "Dev.to",
+      "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg"
+    }
+  ]
 }
