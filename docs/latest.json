@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-20T21:45:57.169Z",
+  "generatedAt": "2026-12-21T01:18:51.726Z",
   "trending": [
     {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
       "source": "Hacker News"
     },
     {
@@ -12,8 +17,8 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "Hacker News"
     },
     {
@@ -41,6 +46,13 @@
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "source": "Hacker News",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https: news.ycombinator.com item?id=46297348 2025…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
@@ -48,11 +60,11 @@
       "image": "https://www.google.com/s2/favicons?domain=colinhacks.com&sz=64"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "Hacker News",
-      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https: news.ycombinator.com item?id=46297348 2025…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=paul.koeck.dev&sz=64"
     },
     {
       "title": "Mistral 5 Architecture Notes",
