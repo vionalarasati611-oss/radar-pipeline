@@ -1,9 +1,14 @@
 {
-  "generatedAt": "2026-12-21T03:53:57.122Z",
+  "generatedAt": "2026-12-21T07:18:37.067Z",
   "trending": [
     {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
       "source": "Hacker News"
     },
     {
@@ -17,8 +22,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "source": "Hacker News"
     },
     {
@@ -30,11 +40,6 @@
       "title": "vunokfertoas/ai-stocks",
       "url": "https://github.com/vunokfertoas/ai-stocks",
       "source": "GitHub Trending"
-    },
-    {
-      "title": "getcheap-dev/get-cheap-ai",
-      "url": "https://github.com/getcheap-dev/get-cheap-ai",
-      "source": "GitHub Trending"
     }
   ],
   "hn": [
@@ -44,6 +49,13 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=verne.sh&sz=64"
     },
     {
       "title": "Ask HN: What are your predictions for 2027?",
@@ -60,18 +72,11 @@
       "image": "https://www.google.com/s2/favicons?domain=paul.koeck.dev&sz=64"
     },
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=verne.sh&sz=64"
-    },
-    {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=danclark.org&sz=64"
     }
   ],
   "github": [
