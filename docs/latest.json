@@ -1,25 +1,20 @@
 {
-  "generatedAt": "2026-12-21T15:47:26.593Z",
+  "generatedAt": "2026-12-21T18:44:50.933Z",
   "trending": [
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "Hacker News"
+    },
     {
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "source": "Hacker News"
     },
     {
-      "title": "OpenAI Voyager announced",
+      "title": "OpenAI Voyager",
       "url": "https://openai.com/index/voyager/",
       "source": "Hacker News"
-    },
-    {
-      "title": "embersocket/docs-ai-kit",
-      "url": "https://github.com/embersocket/docs-ai-kit",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "lock2049/nextjs-app-router-kit",
-      "url": "https://github.com/lock2049/nextjs-app-router-kit",
-      "source": "GitHub Trending"
     },
     {
       "title": "vunokfertoas/ai-stocks",
@@ -39,6 +34,13 @@
   ],
   "hn": [
     {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=simmsreeve.com&sz=64"
+    },
+    {
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
       "source": "Hacker News",
@@ -46,7 +48,7 @@
       "image": "https://www.google.com/s2/favicons?domain=sebastianraschka.com&sz=64"
     },
     {
-      "title": "OpenAI Voyager announced",
+      "title": "OpenAI Voyager",
       "url": "https://openai.com/index/voyager/",
       "source": "Hacker News",
       "summary": "",
@@ -54,20 +56,6 @@
     }
   ],
   "github": [
-    {
-      "title": "embersocket/docs-ai-kit",
-      "url": "https://github.com/embersocket/docs-ai-kit",
-      "source": "GitHub Trending",
-      "summary": "Production Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "image": "https://opengraph.githubassets.com/1/embersocket/docs-ai-kit"
-    },
-    {
-      "title": "lock2049/nextjs-app-router-kit",
-      "url": "https://github.com/lock2049/nextjs-app-router-kit",
-      "source": "GitHub Trending",
-      "summary": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
-      "image": "https://opengraph.githubassets.com/1/lock2049/nextjs-app-router-kit"
-    },
     {
       "title": "vunokfertoas/ai-stocks",
       "url": "https://github.com/vunokfertoas/ai-stocks",
