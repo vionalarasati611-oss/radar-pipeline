@@ -1,60 +1,36 @@
 {
-  "generatedAt": "2026-12-22T12:52:56.697Z",
+  "generatedAt": "2026-12-22T15:45:42.287Z",
   "trending": [
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News"
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Sasha-xdd/llm-jailbreak-hub",
-      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-      "source": "GitHub Trending"
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "source": "Dev.to"
     }
   ],
   "hn": [
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=mutable.cc&sz=64"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.comentr.com&sz=64"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its…",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
-  "github": [
-    {
-      "title": "Sasha-xdd/llm-jailbreak-hub",
-      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-      "source": "GitHub Trending",
-      "summary": "Probe prompt injection and social engineering, then compare model responses by technique.",
-      "image": "https://opengraph.githubassets.com/1/Sasha-xdd/llm-jailbreak-hub"
-    }
-  ],
+  "github": [],
   "reddit": [],
   "youtube": [],
-  "devto": []
+  "devto": [
+    {
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "source": "Dev.to",
+      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png"
+    }
+  ]
 }
