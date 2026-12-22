@@ -319,6 +319,26 @@
       "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
       "title": "Execution Is Cheap Now. Attention Isn't.",
       "date": "2026-12-22"
+    },
+    "768fca9ff48d45f5": {
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "date": "2026-12-22"
+    },
+    "73c1e4b7ed52f4cf": {
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "date": "2026-12-22"
+    },
+    "d883ed7472ca991e": {
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "date": "2026-12-22"
+    },
+    "fb8c74eed44e0a4f": {
+      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+      "title": "Sasha-xdd/llm-jailbreak-hub",
+      "date": "2026-12-22"
     }
   },
   "postsByDate": {
@@ -328,6 +348,6 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 1,
-    "2026-12-22": 2
+    "2026-12-22": 3
   }
 }
