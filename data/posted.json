@@ -274,6 +274,31 @@
       "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "date": "2026-12-21"
+    },
+    "5685e97eef09b169": {
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "date": "2026-12-22"
+    },
+    "9935b53850acd722": {
+      "url": "https://openai.com/index/voyager/",
+      "title": "OpenAI Voyager",
+      "date": "2026-12-22"
+    },
+    "2d83cc92713d29fb": {
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "date": "2026-12-22"
+    },
+    "446ffdd3202a17c5": {
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-22"
+    },
+    "bd43c2a54a5ff899": {
+      "url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "date": "2026-12-22"
     }
   },
   "postsByDate": {
@@ -282,6 +307,7 @@
     "2026-12-18": 3,
     "2026-12-19": 2,
     "2026-12-20": 3,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   }
 }
