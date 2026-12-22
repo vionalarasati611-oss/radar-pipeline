@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:55:23.803Z",
+  "generatedAt": "2026-12-22T03:48:35.207Z",
   "trending": [
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News"
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News"
-    },
     {
       "title": "getcheap-dev/get-cheap-ai",
       "url": "https://github.com/getcheap-dev/get-cheap-ai",
@@ -40,45 +15,14 @@
       "title": "OskarGroth/ZeroKit",
       "url": "https://github.com/OskarGroth/ZeroKit",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "Dev.to"
     }
   ],
-  "hn": [
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "summary": "System card: https: assets.claude.com 7996e9381a207d0a7254bfc3aa6d8a39cb...",
-      "image": "https://www.google.com/s2/favicons?domain=www.anthropic.com&sz=64"
-    },
-    {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-    },
-    {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=claude.ai&sz=64"
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "source": "Hacker News",
-      "summary": "Related: https: www.math.columbia.edu ~woit wordpress ?p=16057",
-      "image": "https://www.google.com/s2/favicons?domain=openai.com&sz=64"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=commontraces.org&sz=64"
-    }
-  ],
+  "hn": [],
   "github": [
     {
       "title": "getcheap-dev/get-cheap-ai",
