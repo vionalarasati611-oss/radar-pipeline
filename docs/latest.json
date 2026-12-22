@@ -1,10 +1,30 @@
 {
-  "generatedAt": "2026-12-22T15:45:42.287Z",
+  "generatedAt": "2026-12-22T18:46:34.144Z",
   "trending": [
     {
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "Dev.to"
     },
     {
       "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
@@ -19,12 +39,40 @@
       "source": "Hacker News",
       "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails change…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "summary": "Ran this gist verbatim for my family tree: https: gist.github.com steveruizok 9741dbc3726334adbc037f7316aa1914 Opus 5.6 s safeguards stoppe…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=64"
     }
   ],
   "github": [],
   "reddit": [],
   "youtube": [],
   "devto": [
+    {
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "Dev.to",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg"
+    },
     {
       "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
       "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
