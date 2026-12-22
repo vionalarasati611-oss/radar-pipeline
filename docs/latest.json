@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:48:35.207Z",
+  "generatedAt": "2026-12-22T06:58:25.214Z",
   "trending": [
     {
       "title": "getcheap-dev/get-cheap-ai",
@@ -7,13 +7,13 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "vunokfertoas/ai-stocks",
-      "url": "https://github.com/vunokfertoas/ai-stocks",
+      "title": "OskarGroth/ZeroKit",
+      "url": "https://github.com/OskarGroth/ZeroKit",
       "source": "GitHub Trending"
     },
     {
-      "title": "OskarGroth/ZeroKit",
-      "url": "https://github.com/OskarGroth/ZeroKit",
+      "title": "kyegomez/Open-Neon",
+      "url": "https://github.com/kyegomez/Open-Neon",
       "source": "GitHub Trending"
     },
     {
@@ -32,18 +32,18 @@
       "image": "https://opengraph.githubassets.com/1/getcheap-dev/get-cheap-ai"
     },
     {
-      "title": "vunokfertoas/ai-stocks",
-      "url": "https://github.com/vunokfertoas/ai-stocks",
-      "source": "GitHub Trending",
-      "summary": "ai stocks ranker: open-source Python CLI scoring NVIDIA, AMD, Broadcom, Microsoft, Meta and other AI names on growth, momentum and valuatio…",
-      "image": "https://opengraph.githubassets.com/1/vunokfertoas/ai-stocks"
-    },
-    {
       "title": "OskarGroth/ZeroKit",
       "url": "https://github.com/OskarGroth/ZeroKit",
       "source": "GitHub Trending",
       "summary": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
       "image": "https://opengraph.githubassets.com/1/OskarGroth/ZeroKit"
+    },
+    {
+      "title": "kyegomez/Open-Neon",
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "source": "GitHub Trending",
+      "summary": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper…",
+      "image": "https://opengraph.githubassets.com/1/kyegomez/Open-Neon"
     }
   ],
   "reddit": [],

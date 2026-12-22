@@ -299,6 +299,26 @@
       "url": "https://commontraces.org/",
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "date": "2026-12-22"
+    },
+    "834905690c5776b4": {
+      "url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "title": "getcheap-dev/get-cheap-ai",
+      "date": "2026-12-22"
+    },
+    "eacc0ca98e9c4210": {
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "title": "OskarGroth/ZeroKit",
+      "date": "2026-12-22"
+    },
+    "a0dbfeb78dbadfac": {
+      "url": "https://github.com/kyegomez/Open-Neon",
+      "title": "kyegomez/Open-Neon",
+      "date": "2026-12-22"
+    },
+    "f7159ff0a18b345b": {
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "date": "2026-12-22"
     }
   },
   "postsByDate": {
@@ -308,6 +328,6 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 2
   }
 }
