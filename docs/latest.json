@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-22T06:58:25.214Z",
+  "generatedAt": "2026-12-22T09:49:04.689Z",
   "trending": [
     {
-      "title": "getcheap-dev/get-cheap-ai",
-      "url": "https://github.com/getcheap-dev/get-cheap-ai",
-      "source": "GitHub Trending"
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News"
     },
     {
-      "title": "OskarGroth/ZeroKit",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "source": "GitHub Trending"
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News"
     },
     {
-      "title": "kyegomez/Open-Neon",
-      "url": "https://github.com/kyegomez/Open-Neon",
-      "source": "GitHub Trending"
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "source": "Hacker News"
     },
     {
-      "title": "Execution Is Cheap Now. Attention Isn't.",
-      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-      "source": "Dev.to"
+      "title": "Sasha-xdd/llm-jailbreak-hub",
+      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+      "source": "GitHub Trending"
     }
   ],
-  "hn": [],
+  "hn": [
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=mutable.cc&sz=64"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.comentr.com&sz=64"
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
+    }
+  ],
   "github": [
     {
-      "title": "getcheap-dev/get-cheap-ai",
-      "url": "https://github.com/getcheap-dev/get-cheap-ai",
+      "title": "Sasha-xdd/llm-jailbreak-hub",
+      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
       "source": "GitHub Trending",
-      "summary": "AI中转站推荐｜API中转站测评排行榜",
-      "image": "https://opengraph.githubassets.com/1/getcheap-dev/get-cheap-ai"
-    },
-    {
-      "title": "OskarGroth/ZeroKit",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "source": "GitHub Trending",
-      "summary": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-      "image": "https://opengraph.githubassets.com/1/OskarGroth/ZeroKit"
-    },
-    {
-      "title": "kyegomez/Open-Neon",
-      "url": "https://github.com/kyegomez/Open-Neon",
-      "source": "GitHub Trending",
-      "summary": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Exper…",
-      "image": "https://opengraph.githubassets.com/1/kyegomez/Open-Neon"
+      "summary": "Probe prompt injection and social engineering, then compare model responses by technique.",
+      "image": "https://opengraph.githubassets.com/1/Sasha-xdd/llm-jailbreak-hub"
     }
   ],
   "reddit": [],
   "youtube": [],
-  "devto": [
-    {
-      "title": "Execution Is Cheap Now. Attention Isn't.",
-      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-      "source": "Dev.to",
-      "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy542bys6t7fov6yuz5u9.jpg"
-    }
-  ]
+  "devto": []
 }
