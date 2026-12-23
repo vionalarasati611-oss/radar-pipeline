@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:13:44.041Z",
+  "generatedAt": "2026-12-23T09:47:58.381Z",
   "trending": [
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -7,8 +7,8 @@
       "source": "Hacker News"
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "source": "Hacker News"
     },
     {
@@ -19,6 +19,11 @@
     {
       "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
       "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "Dev.to"
+    },
+    {
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
       "source": "Dev.to"
     },
     {
@@ -41,11 +46,11 @@
       "image": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=64"
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=humanparadox.org&sz=64"
+      "summary": "On December 8, the page said: What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worr…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
   "github": [
@@ -66,6 +71,13 @@
       "source": "Dev.to",
       "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg"
+    },
+    {
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "source": "Dev.to",
+      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit g…",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg"
     },
     {
       "title": "The Third Cup: My Build Passed, My First Video Didn't",
