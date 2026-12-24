@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-24T01:19:21.586Z",
+  "generatedAt": "2026-12-24T10:04:47.922Z",
   "trending": [
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News"
-    },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News"
+      "title": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "source": "GitHub Trending"
     },
     {
-      "title": "charles-grove/grove",
-      "url": "https://github.com/charles-grove/grove",
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending"
     },
     {
@@ -32,8 +32,8 @@
       "source": "Dev.to"
     },
     {
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "source": "Dev.to"
     },
     {
@@ -44,34 +44,34 @@
   ],
   "hn": [
     {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "source": "Hacker News",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https: rootkit.zone challenges Separately, I have Daybreak Blue access, and thoug…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=www.adriankrebs.ch&sz=64"
-    },
-    {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     }
   ],
   "github": [
     {
-      "title": "charles-grove/grove",
-      "url": "https://github.com/charles-grove/grove",
+      "title": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "source": "GitHub Trending",
-      "summary": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-      "image": "https://opengraph.githubassets.com/1/charles-grove/grove"
+      "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia"
+    },
+    {
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "source": "GitHub Trending",
+      "summary": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/deepseek-harness-pojia"
+    },
+    {
+      "title": "hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "source": "GitHub Trending",
+      "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
     },
     {
       "title": "hawerjamon/ai-character",
@@ -92,11 +92,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg"
     },
     {
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "source": "Dev.to",
-      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg"
+      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png"
     },
     {
       "title": "The Third Cup: My Build Passed, My First Video Didn't",
