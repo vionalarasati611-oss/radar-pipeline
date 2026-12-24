@@ -1,24 +1,19 @@
 {
-  "generatedAt": "2026-12-23T18:55:31.669Z",
+  "generatedAt": "2026-12-24T01:19:21.586Z",
   "trending": [
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News"
     },
     {
@@ -40,36 +35,34 @@
       "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
       "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
       "source": "Dev.to"
+    },
+    {
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+      "source": "Dev.to"
     }
   ],
   "hn": [
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I m kind of aggravated by the track. I m annoyed enoug…",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https: rootkit.zone challenges Separately, I have Daybreak Blue access, and thoug…",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "summary": "On December 8, the page said: What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worr…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobil…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.notebookcheck.net&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=www.adriankrebs.ch&sz=64"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     }
   ],
   "github": [
