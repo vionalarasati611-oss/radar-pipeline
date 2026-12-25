@@ -1,9 +1,19 @@
 {
-  "generatedAt": "2026-12-24T18:37:53.288Z",
+  "generatedAt": "2026-12-25T01:13:00.402Z",
   "trending": [
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "source": "Hacker News"
     },
     {
@@ -12,34 +22,24 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "bharinosha/deepseek-harness-pojia",
-      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "title": "binkljinokef/strix",
+      "url": "https://github.com/binkljinokef/strix",
       "source": "GitHub Trending"
     },
     {
-      "title": "hawerjamon/gpt-pojia",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "title": "zeeekh35k/firecrawl",
+      "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending"
     },
     {
-      "title": "hawerjamon/ai-character",
-      "url": "https://github.com/hawerjamon/ai-character",
+      "title": "bharinosha/espectre",
+      "url": "https://github.com/bharinosha/espectre",
       "source": "GitHub Trending"
     },
     {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "source": "Dev.to"
-    },
-    {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-      "source": "Dev.to"
-    },
-    {
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "source": "Dev.to"
+      "title": "joranemla/reverse-api-engineer",
+      "url": "https://github.com/joranemla/reverse-api-engineer",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
@@ -49,6 +49,20 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=vectorwire.ai&sz=64"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.semafor.com&sz=64"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "source": "Hacker News",
+      "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https: news.ycombinator.com item?id=50990354 I apologise for…",
+      "image": "https://www.google.com/s2/favicons?domain=gist.github.com&sz=64"
     }
   ],
   "github": [
@@ -60,37 +74,37 @@
       "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia"
     },
     {
-      "title": "bharinosha/deepseek-harness-pojia",
-      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "title": "binkljinokef/strix",
+      "url": "https://github.com/binkljinokef/strix",
       "source": "GitHub Trending",
-      "summary": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
-      "image": "https://opengraph.githubassets.com/1/bharinosha/deepseek-harness-pojia"
+      "summary": "strix — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/binkljinokef/strix"
     },
     {
-      "title": "hawerjamon/gpt-pojia",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "title": "zeeekh35k/firecrawl",
+      "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending",
-      "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-      "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
+      "summary": "firecrawl — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
     },
     {
-      "title": "hawerjamon/ai-character",
-      "url": "https://github.com/hawerjamon/ai-character",
+      "title": "bharinosha/espectre",
+      "url": "https://github.com/bharinosha/espectre",
       "source": "GitHub Trending",
-      "summary": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card previe…",
-      "image": "https://opengraph.githubassets.com/1/hawerjamon/ai-character"
+      "summary": "espectre — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/espectre"
+    },
+    {
+      "title": "joranemla/reverse-api-engineer",
+      "url": "https://github.com/joranemla/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "summary": "reverse-api-engineer — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/joranemla/reverse-api-engineer"
     }
   ],
   "reddit": [],
   "youtube": [],
   "devto": [
-    {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "source": "Dev.to",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
-    },
     {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
       "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
@@ -104,6 +118,13 @@
       "source": "Dev.to",
       "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png"
+    },
+    {
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "source": "Dev.to",
+      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
     },
     {
       "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
