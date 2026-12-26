@@ -1,34 +1,29 @@
 {
-  "generatedAt": "2026-12-25T18:38:26.496Z",
+  "generatedAt": "2026-12-26T01:02:20.555Z",
   "trending": [
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News"
-    },
     {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
       "source": "Hacker News"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "source": "Hacker News"
     },
     {
       "title": "zeeekh35k/deepseek-pojia",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "binkljinokef/strix",
-      "url": "https://github.com/binkljinokef/strix",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending"
     },
     {
@@ -40,16 +35,14 @@
       "title": "joranemla/reverse-api-engineer",
       "url": "https://github.com/joranemla/reverse-api-engineer",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "bharinosha/gnm",
+      "url": "https://github.com/bharinosha/gnm",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.semafor.com&sz=64"
-    },
     {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
@@ -58,11 +51,25 @@
       "image": "https://www.google.com/s2/favicons?domain=grugbrain.dev&sz=64"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "summary": "Just read through Anthropic’s privacy policy https: www.anthropic.com legal privacy Section 10 says about my inputs and outputs: To improve…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=calif.io&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=docs.inference.coop&sz=64"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
     }
   ],
   "github": [
@@ -72,20 +79,6 @@
       "source": "GitHub Trending",
       "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia"
-    },
-    {
-      "title": "binkljinokef/strix",
-      "url": "https://github.com/binkljinokef/strix",
-      "source": "GitHub Trending",
-      "summary": "strix — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/binkljinokef/strix"
-    },
-    {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
-      "source": "GitHub Trending",
-      "summary": "firecrawl — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
     },
     {
       "title": "bharinosha/espectre",
@@ -100,6 +93,20 @@
       "source": "GitHub Trending",
       "summary": "reverse-api-engineer — adapted from a trending project",
       "image": "https://opengraph.githubassets.com/1/joranemla/reverse-api-engineer"
+    },
+    {
+      "title": "bharinosha/gnm",
+      "url": "https://github.com/bharinosha/gnm",
+      "source": "GitHub Trending",
+      "summary": "gnm — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/gnm"
+    },
+    {
+      "title": "binkljinokef/strix",
+      "url": "https://github.com/binkljinokef/strix",
+      "source": "GitHub Trending",
+      "summary": "strix — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/binkljinokef/strix"
     }
   ],
   "reddit": [],
