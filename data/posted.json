@@ -339,6 +339,31 @@
       "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
       "title": "Sasha-xdd/llm-jailbreak-hub",
       "date": "2026-12-22"
+    },
+    "45cdc552181d9f31": {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "date": "2026-12-27"
+    },
+    "d6cbe203fb814f28": {
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "date": "2026-12-27"
+    },
+    "3f483554b01dc027": {
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "date": "2026-12-27"
+    },
+    "2cfafd785c8e7454": {
+      "url": "https://github.com/PycKamil/skyfall",
+      "title": "PycKamil/skyfall",
+      "date": "2026-12-27"
+    },
+    "1823c3458a0501fc": {
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "title": "zeeekh35k/deepseek-pojia",
+      "date": "2026-12-27"
     }
   },
   "postsByDate": {
@@ -348,6 +373,7 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 1,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-27": 1
   }
 }
