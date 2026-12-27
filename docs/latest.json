@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:39:23.866Z",
+  "generatedAt": "2026-12-27T05:28:09.299Z",
   "trending": [
     {
       "title": "Tell HN: Everyone is building something and no one is using anything",
@@ -12,8 +12,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "source": "Hacker News"
     },
     {
@@ -22,8 +27,8 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "bharinosha/espectre",
-      "url": "https://github.com/bharinosha/espectre",
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "GitHub Trending"
     },
     {
@@ -34,11 +39,6 @@
     {
       "title": "bharinosha/gnm",
       "url": "https://github.com/bharinosha/gnm",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "binkljinokef/strix",
-      "url": "https://github.com/binkljinokef/strix",
       "source": "GitHub Trending"
     }
   ],
@@ -58,11 +58,18 @@
       "image": "https://www.google.com/s2/favicons?domain=epoch.ai&sz=64"
     },
     {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "source": "Hacker News",
-      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=archaeologymag.com&sz=64"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.stepsecurity.io&sz=64"
     }
   ],
   "github": [
@@ -74,11 +81,11 @@
       "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia"
     },
     {
-      "title": "bharinosha/espectre",
-      "url": "https://github.com/bharinosha/espectre",
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "GitHub Trending",
-      "summary": "espectre — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/bharinosha/espectre"
+      "summary": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/deepseek-harness-pojia"
     },
     {
       "title": "joranemla/reverse-api-engineer",
@@ -106,11 +113,18 @@
   "youtube": [],
   "devto": [
     {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "title": "My account got suspended, because of my own tool 😢",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
       "source": "Dev.to",
-      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit g…",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg"
+      "summary": "I wasn't serious yesterday. But it happened again today. 🤯 I had built a small VS Code extension...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96xf8ta8t16fuj3dlpgf.png"
+    },
+    {
+      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
+      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
+      "source": "Dev.to",
+      "summary": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvkm7a2pjs5lawf4dir5u.png"
     },
     {
       "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
@@ -120,13 +134,6 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg"
     },
     {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "source": "Dev.to",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
-    },
-    {
       "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
       "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "source": "Dev.to",
@@ -134,11 +141,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png"
     },
     {
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
       "source": "Dev.to",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
+      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png"
     }
   ]
 }
