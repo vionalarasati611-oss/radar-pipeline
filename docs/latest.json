@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:35:35.563Z",
+  "generatedAt": "2026-12-28T00:52:50.382Z",
   "trending": [
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -7,8 +7,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "joranemla/reverse-api-engineer",
-      "url": "https://github.com/joranemla/reverse-api-engineer",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News"
+    },
+    {
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "GitHub Trending"
     },
     {
@@ -35,11 +40,6 @@
       "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
       "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "source": "Dev.to"
-    },
-    {
-      "title": "My account got suspended, because of my own tool 😢",
-      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "source": "Dev.to"
     }
   ],
   "hn": [
@@ -49,15 +49,22 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=www.nippon.com&sz=64"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=epoch.ai&sz=64"
     }
   ],
   "github": [
     {
-      "title": "joranemla/reverse-api-engineer",
-      "url": "https://github.com/joranemla/reverse-api-engineer",
+      "title": "bharinosha/deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
       "source": "GitHub Trending",
-      "summary": "reverse-api-engineer — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/joranemla/reverse-api-engineer"
+      "summary": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "image": "https://opengraph.githubassets.com/1/bharinosha/deepseek-harness-pojia"
     },
     {
       "title": "bharinosha/gnm",
@@ -113,11 +120,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbmsrjksyaoqmbkjrelqy.jpg"
     },
     {
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
       "source": "Dev.to",
-      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png"
+      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
     }
   ]
 }

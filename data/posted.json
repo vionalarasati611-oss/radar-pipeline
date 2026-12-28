@@ -364,6 +364,31 @@
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "title": "zeeekh35k/deepseek-pojia",
       "date": "2026-12-27"
+    },
+    "eff8738410548677": {
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "date": "2026-12-28"
+    },
+    "460595537776b91b": {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "date": "2026-12-28"
+    },
+    "202a1afc18974dd2": {
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "title": "bharinosha/deepseek-harness-pojia",
+      "date": "2026-12-28"
+    },
+    "3d20958628662061": {
+      "url": "https://github.com/bharinosha/gnm",
+      "title": "bharinosha/gnm",
+      "date": "2026-12-28"
+    },
+    "88c46f352a0d694b": {
+      "url": "https://github.com/binkljinokef/strix",
+      "title": "binkljinokef/strix",
+      "date": "2026-12-28"
     }
   },
   "postsByDate": {
@@ -374,6 +399,7 @@
     "2026-12-20": 3,
     "2026-12-21": 1,
     "2026-12-22": 3,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   }
 }
