@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:09:14.887Z",
+  "generatedAt": "2026-12-28T22:17:33.400Z",
   "trending": [
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -7,9 +7,29 @@
       "source": "Hacker News"
     },
     {
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "oy-ai/konyok",
+      "url": "https://github.com/oy-ai/konyok",
+      "source": "GitHub Trending"
     },
     {
       "title": "hawerjamon/gpt-pojia",
@@ -17,28 +37,8 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "Why AI Makes Solo Devs Faster but Teams Slower",
-      "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-      "source": "Dev.to"
-    },
-    {
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "source": "Dev.to"
-    },
-    {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "source": "Dev.to"
-    },
-    {
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
       "source": "Dev.to"
     }
   ],
@@ -51,32 +51,60 @@
       "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
     },
     {
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "Hacker News",
-      "summary": "I ll most likely end this post by blaming everything on AI, but I know very well that isn t the case. Yes, a huge change is happening. I ve…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News",
+      "summary": "https: www.reuters.com live live-trump-says-us-has-launched... https: www.nytimes.com live 2026 12 28 world cuba-us-strike... https: www.cn…",
+      "image": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64"
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=de-claude.net&sz=64"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=lwn.net&sz=64"
     }
   ],
   "github": [
+    {
+      "title": "oy-ai/konyok",
+      "url": "https://github.com/oy-ai/konyok",
+      "source": "GitHub Trending",
+      "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
+      "image": "https://opengraph.githubassets.com/1/oy-ai/konyok"
+    },
     {
       "title": "hawerjamon/gpt-pojia",
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending",
       "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
       "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
-    },
-    {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
-      "source": "GitHub Trending",
-      "summary": "firecrawl — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
     }
   ],
   "reddit": [],
   "youtube": [],
   "devto": [
+    {
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "source": "Dev.to",
+      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
+    },
     {
       "title": "Why AI Makes Solo Devs Faster but Teams Slower",
       "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
@@ -99,18 +127,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
     },
     {
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
       "source": "Dev.to",
-      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png"
-    },
-    {
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
-      "source": "Dev.to",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
+      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
     }
   ]
 }
