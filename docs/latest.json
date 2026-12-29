@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:17:33.400Z",
+  "generatedAt": "2026-12-29T06:54:52.270Z",
   "trending": [
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "source": "Hacker News"
-    },
     {
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
@@ -22,8 +12,23 @@
       "source": "Hacker News"
     },
     {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News"
+    },
+    {
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News"
     },
     {
@@ -35,28 +40,9 @@
       "title": "hawerjamon/gpt-pojia",
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending"
-    },
-    {
-      "title": "Over 400 comments fixed my AI audit record",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "source": "Dev.to"
     }
   ],
   "hn": [
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
-    },
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
-    },
     {
       "title": "US launches airstrikes on Cuba",
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
@@ -72,11 +58,25 @@
       "image": "https://www.google.com/s2/favicons?domain=de-claude.net&sz=64"
     },
     {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=lwn.net&sz=64"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.fredgao.com&sz=64"
     }
   ],
   "github": [
@@ -93,18 +93,18 @@
       "source": "GitHub Trending",
       "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
       "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
+    },
+    {
+      "title": "zeeekh35k/firecrawl",
+      "url": "https://github.com/zeeekh35k/firecrawl",
+      "source": "GitHub Trending",
+      "summary": "firecrawl — adapted from a trending project",
+      "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
     }
   ],
   "reddit": [],
   "youtube": [],
   "devto": [
-    {
-      "title": "Over 400 comments fixed my AI audit record",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "source": "Dev.to",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
-    },
     {
       "title": "Why AI Makes Solo Devs Faster but Teams Slower",
       "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
@@ -120,11 +120,18 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Faws-cleanup-agent-sentry-tracing%2Fmain%2Fdocs%2Fgithub-cover.png"
     },
     {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
       "source": "Dev.to",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
+      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
+    },
+    {
+      "title": "How Much AI Does a Toaster Actually Need?",
+      "url": "https://dev.to/sylwia-lask/how-much-ai-does-a-toaster-actually-need-4h5m",
+      "source": "Dev.to",
+      "summary": "In Poland, Christmas is a pretty big deal, and naturally, that means buying presents for everyone....",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frz5xfhm35xgyfmkyu7xr.png"
     },
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
