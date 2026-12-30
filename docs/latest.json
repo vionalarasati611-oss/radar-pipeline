@@ -1,19 +1,24 @@
 {
-  "generatedAt": "2026-12-29T23:24:53.285Z",
+  "generatedAt": "2026-12-30T05:58:09.393Z",
   "trending": [
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News"
-    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News"
     },
     {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News"
+    },
+    {
       "title": "oy-ai/konyok",
       "url": "https://github.com/oy-ai/konyok",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "joranemla/dsh-pojia",
+      "url": "https://github.com/joranemla/dsh-pojia",
       "source": "GitHub Trending"
     },
     {
@@ -27,35 +32,30 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "source": "Dev.to"
-    },
-    {
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
-      "source": "Dev.to"
-    },
-    {
       "title": "Over 400 comments fixed my AI audit record",
       "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "source": "Dev.to"
+    },
+    {
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
       "source": "Dev.to"
     }
   ],
   "hn": [
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
       "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lot…",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     }
   ],
   "github": [
@@ -65,6 +65,13 @@
       "source": "GitHub Trending",
       "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, G…",
       "image": "https://opengraph.githubassets.com/1/oy-ai/konyok"
+    },
+    {
+      "title": "joranemla/dsh-pojia",
+      "url": "https://github.com/joranemla/dsh-pojia",
+      "source": "GitHub Trending",
+      "summary": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
+      "image": "https://opengraph.githubassets.com/1/joranemla/dsh-pojia"
     },
     {
       "title": "hawerjamon/gpt-pojia",
@@ -85,25 +92,18 @@
   "youtube": [],
   "devto": [
     {
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "source": "Dev.to",
-      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
-    },
-    {
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
-      "source": "Dev.to",
-      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
-    },
-    {
       "title": "Over 400 comments fixed my AI audit record",
       "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
       "source": "Dev.to",
       "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
+    },
+    {
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "source": "Dev.to",
+      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
     },
     {
       "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
@@ -118,6 +118,13 @@
       "source": "Dev.to",
       "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
       "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
+    },
+    {
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+      "source": "Dev.to",
+      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
     }
   ]
 }
