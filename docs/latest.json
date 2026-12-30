@@ -1,9 +1,19 @@
 {
-  "generatedAt": "2026-12-30T05:58:09.393Z",
+  "generatedAt": "2026-12-30T14:03:43.602Z",
   "trending": [
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News"
+    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
       "source": "Hacker News"
     },
     {
@@ -30,24 +40,28 @@
       "title": "zeeekh35k/firecrawl",
       "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending"
-    },
-    {
-      "title": "Over 400 comments fixed my AI audit record",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "source": "Dev.to"
-    },
-    {
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "source": "Dev.to"
     }
   ],
   "hn": [
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=twitter.com&sz=64"
+    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "source": "Hacker News",
       "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lot…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "source": "Hacker News",
+      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can e…",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
@@ -113,18 +127,18 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
     },
     {
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
-      "source": "Dev.to",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
-    },
-    {
       "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
       "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
       "source": "Dev.to",
       "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
+    },
+    {
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "source": "Dev.to",
+      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
     }
   ]
 }
