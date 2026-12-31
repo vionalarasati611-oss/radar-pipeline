@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:36:03.259Z",
+  "generatedAt": "2026-12-31T05:58:57.901Z",
   "trending": [
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
@@ -22,6 +22,11 @@
       "source": "Hacker News"
     },
     {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News"
+    },
+    {
       "title": "oy-ai/konyok",
       "url": "https://github.com/oy-ai/konyok",
       "source": "GitHub Trending"
@@ -32,13 +37,8 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "hawerjamon/gpt-pojia",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
+      "title": "hawerjamon/claude-prompts",
+      "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
     }
   ],
@@ -70,6 +70,13 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.reddit.com&sz=64"
     }
   ],
   "github": [
@@ -86,6 +93,13 @@
       "source": "GitHub Trending",
       "summary": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
       "image": "https://opengraph.githubassets.com/1/joranemla/dsh-pojia"
+    },
+    {
+      "title": "hawerjamon/claude-prompts",
+      "url": "https://github.com/hawerjamon/claude-prompts",
+      "source": "GitHub Trending",
+      "summary": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
+      "image": "https://opengraph.githubassets.com/1/hawerjamon/claude-prompts"
     },
     {
       "title": "hawerjamon/gpt-pojia",
@@ -113,11 +127,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
     },
     {
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
       "source": "Dev.to",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd9i5czzht8eje3z968s4.webp"
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports fl…",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
     },
     {
       "title": "Over 400 comments fixed my AI audit record",
@@ -134,11 +148,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
     },
     {
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
       "source": "Dev.to",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI. Just the...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3v5siqs6nv1m3c57oyot.png"
+      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
     }
   ]
 }
