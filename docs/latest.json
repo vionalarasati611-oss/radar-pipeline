@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-31T05:58:57.901Z",
+  "generatedAt": "2026-12-31T14:20:13.433Z",
   "trending": [
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "source": "Hacker News"
-    },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
@@ -17,13 +12,13 @@
       "source": "Hacker News"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News"
     },
     {
@@ -32,24 +27,22 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "joranemla/dsh-pojia",
-      "url": "https://github.com/joranemla/dsh-pojia",
+      "title": "joranemla/dsh-jailbreak",
+      "url": "https://github.com/joranemla/dsh-jailbreak",
       "source": "GitHub Trending"
     },
     {
-      "title": "hawerjamon/claude-prompts",
-      "url": "https://github.com/hawerjamon/claude-prompts",
+      "title": "hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "zeeekh35k/firecrawl",
+      "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "source": "Hacker News",
-      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can e…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
@@ -65,18 +58,18 @@
       "image": "https://www.google.com/s2/favicons?domain=www.jonathanlhuang.com&sz=64"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.reddit.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     }
   ],
   "github": [
@@ -88,24 +81,17 @@
       "image": "https://opengraph.githubassets.com/1/oy-ai/konyok"
     },
     {
-      "title": "joranemla/dsh-pojia",
-      "url": "https://github.com/joranemla/dsh-pojia",
+      "title": "joranemla/dsh-jailbreak",
+      "url": "https://github.com/joranemla/dsh-jailbreak",
       "source": "GitHub Trending",
-      "summary": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
-      "image": "https://opengraph.githubassets.com/1/joranemla/dsh-pojia"
-    },
-    {
-      "title": "hawerjamon/claude-prompts",
-      "url": "https://github.com/hawerjamon/claude-prompts",
-      "source": "GitHub Trending",
-      "summary": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
-      "image": "https://opengraph.githubassets.com/1/hawerjamon/claude-prompts"
+      "summary": "dsh jailbreak — DeepSeek​​ Harness 可视化破甲工作流：画布编排破甲工艺，适配 DSH / Codex / Claude Code，带 adapters、MCP 与站点。",
+      "image": "https://opengraph.githubassets.com/1/joranemla/dsh-jailbreak"
     },
     {
       "title": "hawerjamon/gpt-pojia",
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending",
-      "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+      "summary": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
       "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
     },
     {
@@ -114,6 +100,13 @@
       "source": "GitHub Trending",
       "summary": "firecrawl — adapted from a trending project",
       "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
+    },
+    {
+      "title": "CyberTofue/Superintelligence-1",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "GitHub Trending",
+      "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "image": "https://opengraph.githubassets.com/1/CyberTofue/Superintelligence-1"
     }
   ],
   "reddit": [],
@@ -148,11 +141,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
     },
     {
-      "title": "Trying to Get Hired While AI Writes the Code?",
-      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
       "source": "Dev.to",
-      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
+      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png"
     }
   ]
 }
