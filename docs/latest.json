@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-31T14:20:13.433Z",
+  "generatedAt": "2026-12-31T21:18:21.748Z",
   "trending": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News"
     },
     {
@@ -17,8 +12,8 @@
       "source": "Hacker News"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "source": "Hacker News"
     },
     {
@@ -27,49 +22,47 @@
       "source": "GitHub Trending"
     },
     {
-      "title": "joranemla/dsh-jailbreak",
-      "url": "https://github.com/joranemla/dsh-jailbreak",
+      "title": "hawerjamon/gpt-pojia",
+      "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending"
     },
     {
-      "title": "hawerjamon/gpt-pojia",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
+      "title": "hawerjamon/claude-prompts",
+      "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
     },
     {
       "title": "zeeekh35k/firecrawl",
       "url": "https://github.com/zeeekh35k/firecrawl",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "CyberTofue/Superintelligence-1",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
     {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=ladybird.org&sz=64"
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.jonathanlhuang.com&sz=64"
+      "summary": "https: github.com openai codex issues 71902 https: x.com thsottiaux status 2138705110570336332",
+      "image": "https://www.google.com/s2/favicons?domain=mooth.ai&sz=64"
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
-      "summary": "",
+      "summary": "https: x.com DavidRBellamy status 2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloak…",
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=www.brendangregg.com&sz=64"
     }
   ],
   "github": [
@@ -81,18 +74,18 @@
       "image": "https://opengraph.githubassets.com/1/oy-ai/konyok"
     },
     {
-      "title": "joranemla/dsh-jailbreak",
-      "url": "https://github.com/joranemla/dsh-jailbreak",
-      "source": "GitHub Trending",
-      "summary": "dsh jailbreak — DeepSeek​​ Harness 可视化破甲工作流：画布编排破甲工艺，适配 DSH / Codex / Claude Code，带 adapters、MCP 与站点。",
-      "image": "https://opengraph.githubassets.com/1/joranemla/dsh-jailbreak"
-    },
-    {
       "title": "hawerjamon/gpt-pojia",
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "source": "GitHub Trending",
       "summary": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
       "image": "https://opengraph.githubassets.com/1/hawerjamon/gpt-pojia"
+    },
+    {
+      "title": "hawerjamon/claude-prompts",
+      "url": "https://github.com/hawerjamon/claude-prompts",
+      "source": "GitHub Trending",
+      "summary": "Claude提示词 — Claude Code skill: hand-drawn style prompt recipes",
+      "image": "https://opengraph.githubassets.com/1/hawerjamon/claude-prompts"
     },
     {
       "title": "zeeekh35k/firecrawl",
@@ -141,11 +134,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
     },
     {
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
       "source": "Dev.to",
-      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png"
+      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
     }
   ]
 }
