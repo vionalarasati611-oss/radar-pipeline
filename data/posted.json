@@ -414,6 +414,31 @@
       "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "title": "The Mind of a DeepSeek Engineer",
       "date": "2026-12-29"
+    },
+    "39e782c13b95e5c2": {
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "date": "2027-01-01"
+    },
+    "37ed4be5160f9311": {
+      "url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "date": "2027-01-01"
+    },
+    "352237b72561a0d1": {
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "date": "2027-01-01"
+    },
+    "47bc13f02e6a31c3": {
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "date": "2027-01-01"
+    },
+    "6503424f519c35ec": {
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "date": "2027-01-01"
     }
   },
   "postsByDate": {
@@ -426,6 +451,7 @@
     "2026-12-22": 3,
     "2026-12-27": 1,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2027-01-01": 1
   }
 }

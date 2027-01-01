@@ -1,19 +1,29 @@
 {
-  "generatedAt": "2026-12-31T21:18:21.748Z",
+  "generatedAt": "2027-01-01T06:29:26.588Z",
   "trending": [
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News"
-    },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News"
     },
     {
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News"
     },
     {
@@ -30,26 +40,9 @@
       "title": "hawerjamon/claude-prompts",
       "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
-    },
-    {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "CyberTofue/Superintelligence-1",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "summary": "https: github.com openai codex issues 71902 https: x.com thsottiaux status 2138705110570336332",
-      "image": "https://www.google.com/s2/favicons?domain=mooth.ai&sz=64"
-    },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
@@ -58,11 +51,32 @@
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "summary": "https: x.com river_ai_inc status 2138699338805301254",
+      "image": "https://www.google.com/s2/favicons?domain=river.ai&sz=64"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since i…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "summary": "OK, after recent events, I guess I m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out,…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.brendangregg.com&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=www.science.org&sz=64"
     }
   ],
   "github": [
@@ -88,11 +102,11 @@
       "image": "https://opengraph.githubassets.com/1/hawerjamon/claude-prompts"
     },
     {
-      "title": "zeeekh35k/firecrawl",
-      "url": "https://github.com/zeeekh35k/firecrawl",
+      "title": "casoukmilert/codex-pojia",
+      "url": "https://github.com/casoukmilert/codex-pojia",
       "source": "GitHub Trending",
-      "summary": "firecrawl — adapted from a trending project",
-      "image": "https://opengraph.githubassets.com/1/zeeekh35k/firecrawl"
+      "summary": "codex 破甲 — 选客户端 → 选提示词模板 → 开启：Codex / Claude Code / Cursor 一键破甲，桌面版 + CLI + 技能包。",
+      "image": "https://opengraph.githubassets.com/1/casoukmilert/codex-pojia"
     },
     {
       "title": "CyberTofue/Superintelligence-1",
@@ -106,18 +120,18 @@
   "youtube": [],
   "devto": [
     {
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "source": "Dev.to",
-      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
-    },
-    {
       "title": "My AI agent said it cleared two queues. It never made the call.",
       "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
       "source": "Dev.to",
       "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports fl…",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
+    },
+    {
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "source": "Dev.to",
+      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot. TL;DR:...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
     },
     {
       "title": "Over 400 comments fixed my AI audit record",
@@ -127,18 +141,18 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
     },
     {
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
-      "source": "Dev.to",
-      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
-    },
-    {
       "title": "Trying to Get Hired While AI Writes the Code?",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
       "source": "Dev.to",
       "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
+    },
+    {
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "source": "Dev.to",
+      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png"
     }
   ]
 }
