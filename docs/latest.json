@@ -1,29 +1,19 @@
 {
-  "generatedAt": "2027-01-01T06:29:26.588Z",
+  "generatedAt": "2027-01-01T17:15:59.069Z",
   "trending": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
       "source": "Hacker News"
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "Hacker News"
     },
     {
@@ -40,43 +30,39 @@
       "title": "hawerjamon/claude-prompts",
       "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "casoukmilert/codex-pojia",
+      "url": "https://github.com/casoukmilert/codex-pojia",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "CyberTofue/Superintelligence-1",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
       "source": "Hacker News",
-      "summary": "https: x.com DavidRBellamy status 2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloak…",
+      "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "summary": "https: x.com river_ai_inc status 2138699338805301254",
-      "image": "https://www.google.com/s2/favicons?domain=river.ai&sz=64"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "source": "Hacker News",
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since i…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News",
-      "summary": "OK, after recent events, I guess I m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out,…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News",
       "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=www.science.org&sz=64"
+      "image": "https://www.google.com/s2/favicons?domain=charemza.name&sz=64"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "Hacker News",
+      "summary": "I am sure this isn t news to many of you, but until my partner s mail provider locked her out of her account this morning I didn t realise…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     }
   ],
   "github": [
@@ -127,6 +113,13 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
     },
     {
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "source": "Dev.to",
+      "summary": "Every green dashboard is a polite lie until you check whether the river moved. ☕ A quick note...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif"
+    },
+    {
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
       "source": "Dev.to",
@@ -146,13 +139,6 @@
       "source": "Dev.to",
       "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
-    },
-    {
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "url": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
-      "source": "Dev.to",
-      "summary": "Wishing you all a blessed Christmas! 🎄 I went to the trouble of over-explaining Singularity News...",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0k1yab02qf2tn3pzuskq.png"
     }
   ]
 }
