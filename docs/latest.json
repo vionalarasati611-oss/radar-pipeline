@@ -1,19 +1,29 @@
 {
-  "generatedAt": "2027-01-01T17:15:59.069Z",
+  "generatedAt": "2027-01-01T23:27:47.438Z",
   "trending": [
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Hacker News"
-    },
     {
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News"
     },
     {
@@ -30,26 +40,9 @@
       "title": "hawerjamon/claude-prompts",
       "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
-    },
-    {
-      "title": "casoukmilert/codex-pojia",
-      "url": "https://github.com/casoukmilert/codex-pojia",
-      "source": "GitHub Trending"
-    },
-    {
-      "title": "CyberTofue/Superintelligence-1",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=github.com&sz=64"
-    },
     {
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
@@ -58,11 +51,32 @@
       "image": "https://www.google.com/s2/favicons?domain=charemza.name&sz=64"
     },
     {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "Hacker News",
-      "summary": "I am sure this isn t news to many of you, but until my partner s mail provider locked her out of her account this morning I didn t realise…",
+      "summary": "Last time I posted this, 11 months ago: https: news.ycombinator.com item?id=46796779",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=timjansen.id&sz=64"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "summary": "I ve been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support ov…",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "summary": "",
+      "image": "https://www.google.com/s2/favicons?domain=www.lesswrong.com&sz=64"
     }
   ],
   "github": [
@@ -106,13 +120,6 @@
   "youtube": [],
   "devto": [
     {
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-      "source": "Dev.to",
-      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports fl…",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
-    },
-    {
       "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
       "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
       "source": "Dev.to",
@@ -127,6 +134,13 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
     },
     {
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "source": "Dev.to",
+      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruuvre067mlvg25cpxwy.png"
+    },
+    {
       "title": "Over 400 comments fixed my AI audit record",
       "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
       "source": "Dev.to",
@@ -134,11 +148,11 @@
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
     },
     {
-      "title": "Trying to Get Hired While AI Writes the Code?",
-      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
       "source": "Dev.to",
-      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports fl…",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
     }
   ]
 }
