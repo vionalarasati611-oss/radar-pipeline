@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T23:27:47.438Z",
+  "generatedAt": "2027-01-02T05:50:40.204Z",
   "trending": [
-    {
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News"
-    },
     {
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News"
     },
     {
@@ -44,17 +44,17 @@
   ],
   "hn": [
     {
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "source": "Hacker News",
-      "summary": "",
-      "image": "https://www.google.com/s2/favicons?domain=charemza.name&sz=64"
-    },
-    {
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "Hacker News",
       "summary": "Last time I posted this, 11 months ago: https: news.ycombinator.com item?id=46796779",
+      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "summary": "If 2026 has taught us anything, it s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that…",
       "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
@@ -109,11 +109,11 @@
       "image": "https://opengraph.githubassets.com/1/casoukmilert/codex-pojia"
     },
     {
-      "title": "CyberTofue/Superintelligence-1",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "title": "khang99kl/claude-skills-zh",
+      "url": "https://github.com/khang99kl/claude-skills-zh",
       "source": "GitHub Trending",
-      "summary": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "image": "https://opengraph.githubassets.com/1/CyberTofue/Superintelligence-1"
+      "summary": "claude skills 中文 — 中文 Claude Code / Codex / Cursor skills 合集",
+      "image": "https://opengraph.githubassets.com/1/khang99kl/claude-skills-zh"
     }
   ],
   "reddit": [],
