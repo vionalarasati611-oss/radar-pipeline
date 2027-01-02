@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2027-01-02T05:50:40.204Z",
+  "generatedAt": "2027-01-02T13:28:06.571Z",
   "trending": [
-    {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "Hacker News"
-    },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
@@ -14,11 +9,6 @@
     {
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "url": "https://news.ycombinator.com/item?id=51150413",
       "source": "Hacker News"
     },
     {
@@ -40,16 +30,19 @@
       "title": "hawerjamon/claude-prompts",
       "url": "https://github.com/hawerjamon/claude-prompts",
       "source": "GitHub Trending"
+    },
+    {
+      "title": "casoukmilert/codex-pojia",
+      "url": "https://github.com/casoukmilert/codex-pojia",
+      "source": "GitHub Trending"
+    },
+    {
+      "title": "khang99kl/claude-skills-zh",
+      "url": "https://github.com/khang99kl/claude-skills-zh",
+      "source": "GitHub Trending"
     }
   ],
   "hn": [
-    {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "source": "Hacker News",
-      "summary": "Last time I posted this, 11 months ago: https: news.ycombinator.com item?id=46796779",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
-    },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
@@ -63,13 +56,6 @@
       "source": "Hacker News",
       "summary": "",
       "image": "https://www.google.com/s2/favicons?domain=timjansen.id&sz=64"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "source": "Hacker News",
-      "summary": "I ve been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support ov…",
-      "image": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64"
     },
     {
       "title": "Newer Claude seems more willing to implement user tracking",
@@ -120,13 +106,6 @@
   "youtube": [],
   "devto": [
     {
-      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
-      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
-      "source": "Dev.to",
-      "summary": "Every green dashboard is a polite lie until you check whether the river moved. ☕ A quick note...",
-      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif"
-    },
-    {
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
       "source": "Dev.to",
@@ -153,6 +132,13 @@
       "source": "Dev.to",
       "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports fl…",
       "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fagent-auditor%2Fmain%2Fdocs%2Fgithub-cover.png"
+    },
+    {
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "source": "Dev.to",
+      "summary": "Every green dashboard is a polite lie until you check whether the river moved. ☕ A quick note...",
+      "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif"
     }
   ]
 }
